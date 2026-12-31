@@ -1461,6 +1461,80 @@
           ]
         }
       ]
+    },
+    {
+      "id": "the-forgotten-village",
+      "title": "The Forgotten Village",
+      "manuscriptKey": "the-forgotten-village",
+      "latestAddedAt": 1798706029914,
+      "sections": [
+        {
+          "id": "chapters",
+          "title": "Chapters",
+          "chapters": [
+            {
+              "id": "the-forgotten-village--chapter-1-the-ancestral-dream",
+              "title": "Chapter 1 The Ancestral Dream",
+              "file": "Books/The Forgotten Village/Chapter 1 The Ancestral Dream.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-2-a-village-reborn",
+              "title": "Chapter 2 A Village Reborn",
+              "file": "Books/The Forgotten Village/Chapter 2 A Village Reborn.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-3-the-woman-without-a-name",
+              "title": "Chapter 3 The Woman Without a Name",
+              "file": "Books/The Forgotten Village/Chapter 3 The Woman Without a Name.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-4-the-unexpected-visitor",
+              "title": "Chapter 4 The Unexpected Visitor",
+              "file": "Books/The Forgotten Village/Chapter 4 The Unexpected Visitor.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-5-the-forgotten-warning",
+              "title": "Chapter 5 The Forgotten Warning",
+              "file": "Books/The Forgotten Village/Chapter 5 The Forgotten Warning.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-6-behind-the-wooden-doors",
+              "title": "Chapter 6 Behind the Wooden Doors",
+              "file": "Books/The Forgotten Village/Chapter 6 Behind the Wooden Doors.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-7-cut-off-from-the-world",
+              "title": "Chapter 7 Cut Off from the World",
+              "file": "Books/The Forgotten Village/Chapter 7 Cut Off from the World.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-8-the-betrayal",
+              "title": "Chapter 8 The Betrayal",
+              "file": "Books/The Forgotten Village/Chapter 8 The Betrayal.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-9-the-inheritance-of-lies",
+              "title": "Chapter 9 The Inheritance of Lies",
+              "file": "Books/The Forgotten Village/Chapter 9 The Inheritance of Lies.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-10-the-woman-who-never-left",
+              "title": "Chapter 10 The Woman Who Never Left",
+              "file": "Books/The Forgotten Village/Chapter 10 The Woman Who Never Left.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-11-a-place-among-the-ancestors",
+              "title": "Chapter 11 A Place Among the Ancestors",
+              "file": "Books/The Forgotten Village/Chapter 11 A Place Among the Ancestors.docx"
+            },
+            {
+              "id": "the-forgotten-village--chapter-12-the-village-remembers",
+              "title": "Chapter 12 The Village Remembers",
+              "file": "Books/The Forgotten Village/Chapter 12 The Village Remembers.docx"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

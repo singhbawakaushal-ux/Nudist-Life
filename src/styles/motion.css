@@ -28,7 +28,8 @@ body::before {
   flex: 1;
   flex-direction: column;
   min-height: 0;
-  animation: ns-page-in var(--motion-med) var(--motion-ease) both;
+  /* Opacity only: a leftover transform would trap the mobile folder drawer. */
+  animation: ns-fade-in var(--motion-med) var(--motion-ease) both;
 }
 
 .library-header,

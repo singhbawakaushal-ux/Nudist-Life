@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import LifestyleIntro from '../components/LifestyleIntro'
 import { useAppState } from '../context/AppState'
 import { shuffleList } from '../lib/shuffle'
@@ -58,6 +59,7 @@ export default function Photos() {
   const [favorites, setFavorites] = useState(() => getPhotoFavorites())
   const [fullscreen, setFullscreen] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+  const [phoneLayout, setPhoneLayout] = useState(() => window.matchMedia('(max-width: 720px)').matches)
   const [keepAwake, setKeepAwake] = useState(() => readJson(storageKeys.keepAwake, true) !== false)
   const touchX = useRef(null)
   const videoRef = useRef(null)
@@ -155,11 +157,61 @@ export default function Photos() {
 
   const currentItems = viewerItems.length ? viewerItems : visible
   const current = viewer != null ? currentItems[viewer] : null
+  const folderPanel = (
+    <>
+      {menuOpen && (
+        <button type="button" className="photos-menu-backdrop" aria-label="Close folders menu" onClick={() => setMenuOpen(false)} />
+      )}
+      <aside className={`photos-folders${menuOpen ? ' photos-folders--open' : ''}`} aria-label="Photo folders">
+        <div className="photos-folders-head">
+          <p className="photos-folders-title">Folders</p>
+          <button type="button" className="photos-menu-close" aria-label="Close folders menu" onClick={() => setMenuOpen(false)}>
+            ×
+          </button>
+        </div>
+        <button
+          type="button"
+          className={`photos-folder-btn${folder === 'all' ? ' photos-folder-btn--active' : ''}`}
+          onClick={() => chooseFolder('all')}
+        >
+          <span>All</span>
+          <span>{photoItems.length}</span>
+        </button>
+        <button
+          type="button"
+          className={`photos-folder-btn${folder === 'favorites' ? ' photos-folder-btn--active' : ''}`}
+          onClick={() => chooseFolder('favorites')}
+        >
+          <span>Favorites</span>
+          <span>{favorites.length}</span>
+        </button>
+        {folders.map((item) => (
+          <button
+            key={item.id}
+            type="button"
+            className={`photos-folder-btn${folder === item.id ? ' photos-folder-btn--active' : ''}`}
+            onClick={() => chooseFolder(item.id)}
+          >
+            <span>{item.label}</span>
+            <span>{item.count}</span>
+          </button>
+        ))}
+      </aside>
+    </>
+  )
 
   useEffect(() => {
     document.body.classList.toggle('photo-fullscreen', fullscreen)
     return () => document.body.classList.remove('photo-fullscreen')
   }, [fullscreen])
+
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 720px)')
+    const sync = () => setPhoneLayout(media.matches)
+    sync()
+    media.addEventListener('change', sync)
+    return () => media.removeEventListener('change', sync)
+  }, [])
 
   useEffect(() => {
     document.body.classList.toggle('photos-menu-open', menuOpen)
@@ -246,48 +298,8 @@ export default function Photos() {
       </header>
 
       <div className="photos-layout">
-        {folders.length > 0 && (
-          <>
-            {menuOpen && (
-              <button type="button" className="photos-menu-backdrop" aria-label="Close folders menu" onClick={() => setMenuOpen(false)} />
-            )}
-            <aside className={`photos-folders${menuOpen ? ' photos-folders--open' : ''}`} aria-label="Photo folders">
-              <div className="photos-folders-head">
-                <p className="photos-folders-title">Folders</p>
-                <button type="button" className="photos-menu-close" aria-label="Close folders menu" onClick={() => setMenuOpen(false)}>
-                  ×
-                </button>
-              </div>
-              <button
-                type="button"
-                className={`photos-folder-btn${folder === 'all' ? ' photos-folder-btn--active' : ''}`}
-                onClick={() => chooseFolder('all')}
-              >
-                <span>All</span>
-                <span>{photoItems.length}</span>
-              </button>
-              <button
-                type="button"
-                className={`photos-folder-btn${folder === 'favorites' ? ' photos-folder-btn--active' : ''}`}
-                onClick={() => chooseFolder('favorites')}
-              >
-                <span>Favorites</span>
-                <span>{favorites.length}</span>
-              </button>
-              {folders.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  className={`photos-folder-btn${folder === item.id ? ' photos-folder-btn--active' : ''}`}
-                  onClick={() => chooseFolder(item.id)}
-                >
-                  <span>{item.label}</span>
-                  <span>{item.count}</span>
-                </button>
-              ))}
-            </aside>
-          </>
-        )}
+        {folders.length > 0 && !phoneLayout && folderPanel}
+        {folders.length > 0 && phoneLayout && createPortal(folderPanel, document.body)}
 
         <div className="photos-main">
           {visible.length > 0 && (
