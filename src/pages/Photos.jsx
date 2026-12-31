@@ -1,0 +1,496 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import LifestyleIntro from '../components/LifestyleIntro'
+import { useAppState } from '../context/AppState'
+import { shuffleList } from '../lib/shuffle'
+import {
+  getPhotoFavorites,
+  readJson,
+  storageKeys,
+  togglePhotoFavorite,
+  writeJson,
+} from '../lib/storage'
+import { useWakeLock } from '../lib/wakeLock'
+import { isVideoItem } from '../lib/media'
+
+const SLIDE_BASE_MS = 3200
+const SLIDE_SPEEDS = [0.5, 1, 1.5, 2, 3]
+
+function folderLabel(id) {
+  if (!id || id === 'other') return 'Other'
+  if (id === 'favorites') return 'Favorites'
+  if (id.startsWith('face-')) {
+    return id.replace('-', ' ').replace(/\b\w/g, (char) => char.toUpperCase())
+  }
+  return id
+}
+
+function readSlideSpeed() {
+  const saved = Number(readJson(storageKeys.slideshowSpeed, 1))
+  return SLIDE_SPEEDS.includes(saved) ? saved : 1
+}
+
+function galleryCountLabel(items) {
+  const videos = items.filter(isVideoItem).length
+  const photos = items.length - videos
+  if (!videos) return `${photos} photos`
+  if (!photos) return `${videos} video${videos === 1 ? '' : 's'}`
+  return `${photos} photos · ${videos} video${videos === 1 ? '' : 's'}`
+}
+
+function showVideoFrame(event) {
+  const video = event.currentTarget
+  if (video.currentTime > 0) return
+  try {
+    video.currentTime = 0.1
+  } catch {
+    // Some browsers block seeking before the video is ready.
+  }
+}
+
+export default function Photos() {
+  const { library, photoItems, search } = useAppState()
+  const [viewer, setViewer] = useState(null)
+  const [viewerItems, setViewerItems] = useState([])
+  const [playing, setPlaying] = useState(false)
+  const [folder, setFolder] = useState('all')
+  const [speed, setSpeed] = useState(readSlideSpeed)
+  const [shuffleOn, setShuffleOn] = useState(() => Boolean(readJson(storageKeys.slideshowShuffle, false)))
+  const [favorites, setFavorites] = useState(() => getPhotoFavorites())
+  const [fullscreen, setFullscreen] = useState(false)
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [keepAwake, setKeepAwake] = useState(() => readJson(storageKeys.keepAwake, true) !== false)
+  const touchX = useRef(null)
+  const videoRef = useRef(null)
+  const slideMs = Math.round(SLIDE_BASE_MS / speed)
+  const status = library.status === 'ready' ? 'ready' : library.status
+  const favoriteSet = useMemo(() => new Set(favorites), [favorites])
+
+  useWakeLock(keepAwake && (playing || viewer != null))
+
+  function changeSpeed(next) {
+    setSpeed(next)
+    writeJson(storageKeys.slideshowSpeed, next)
+  }
+
+  function changeShuffle(next) {
+    setShuffleOn(next)
+    writeJson(storageKeys.slideshowShuffle, next)
+  }
+
+  function changeKeepAwake(next) {
+    setKeepAwake(next)
+    writeJson(storageKeys.keepAwake, next)
+  }
+
+  function toggleFavorite(src) {
+    setFavorites(togglePhotoFavorite(src))
+  }
+
+  function closeViewer() {
+    setPlaying(false)
+    setViewer(null)
+    setViewerItems([])
+    setFullscreen(false)
+  }
+
+  function chooseFolder(next) {
+    setFolder(next)
+    setMenuOpen(false)
+    closeViewer()
+  }
+
+  function openViewer(index, items = visible) {
+    setViewerItems(items)
+    setViewer(index)
+    setPlaying(false)
+  }
+
+  function startSlideshow() {
+    const items = shuffleOn ? shuffleList(visible) : visible
+    setViewerItems(items)
+    setViewer(0)
+    setPlaying(true)
+  }
+
+  function stepViewer(delta) {
+    setViewer((index) => {
+      const next = (index + delta + viewerItems.length) % viewerItems.length
+      return next
+    })
+  }
+
+  const folders = useMemo(() => {
+    const counts = new Map()
+    for (const item of photoItems) {
+      const id = item.folder || 'other'
+      counts.set(id, (counts.get(id) || 0) + 1)
+    }
+    return [...counts.entries()]
+      .sort((a, b) => {
+        if (a[0] === 'other') return 1
+        if (b[0] === 'other') return -1
+        return a[0].localeCompare(b[0], undefined, { numeric: true })
+      })
+      .map(([id, count]) => ({
+        id,
+        label: folderLabel(id),
+        count,
+      }))
+  }, [photoItems])
+
+  const visible = useMemo(() => {
+    const query = search.trim().toLowerCase()
+    let list = photoItems
+    if (folder === 'favorites') list = photoItems.filter((item) => favoriteSet.has(item.src))
+    else if (folder !== 'all') list = photoItems.filter((item) => (item.folder || 'other') === folder)
+    if (query) {
+      list = list.filter(
+        (item) =>
+          item.name.toLowerCase().includes(query) ||
+          (item.folder || '').toLowerCase().includes(query),
+      )
+    }
+    return [...list].sort((a, b) => (a.order || 0) - (b.order || 0))
+  }, [photoItems, search, folder, favoriteSet])
+
+  const currentItems = viewerItems.length ? viewerItems : visible
+  const current = viewer != null ? currentItems[viewer] : null
+
+  useEffect(() => {
+    document.body.classList.toggle('photo-fullscreen', fullscreen)
+    return () => document.body.classList.remove('photo-fullscreen')
+  }, [fullscreen])
+
+  useEffect(() => {
+    document.body.classList.toggle('photos-menu-open', menuOpen)
+    return () => document.body.classList.remove('photos-menu-open')
+  }, [menuOpen])
+
+  useEffect(() => {
+    if (!menuOpen) return undefined
+    const onKey = (event) => {
+      if (event.key === 'Escape') setMenuOpen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [menuOpen])
+
+  useEffect(() => {
+    if (viewer == null) return undefined
+    const onKey = (event) => {
+      if (event.key === 'Escape') {
+        if (fullscreen) setFullscreen(false)
+        else closeViewer()
+      }
+      if (event.key === 'ArrowRight') stepViewer(1)
+      if (event.key === 'ArrowLeft') stepViewer(-1)
+      if (event.key === 'f' || event.key === 'F') setFullscreen((value) => !value)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [viewer, currentItems.length, fullscreen])
+
+  useEffect(() => {
+    if (!playing || viewer == null || currentItems.length === 0) return undefined
+    if (isVideoItem(current)) {
+      const video = videoRef.current
+      if (video) {
+        video.muted = true
+        video.play().catch(() => {})
+      }
+      return undefined
+    }
+    const timer = window.setInterval(() => {
+      setViewer((index) => {
+        const next = (index + 1) % currentItems.length
+        return next
+      })
+    }, slideMs)
+    return () => window.clearInterval(timer)
+  }, [playing, viewer, currentItems.length, slideMs, current])
+
+  useEffect(() => {
+    const video = videoRef.current
+    if (!video) return
+    if (playing) {
+      video.muted = true
+      video.play().catch(() => {})
+    } else {
+      video.pause()
+    }
+  }, [playing, current?.src])
+
+  return (
+    <main className="page library-page photos-page">
+      {!search && folder === 'all' && <LifestyleIntro variant="gallery" />}
+
+      <header className="library-header photos-header">
+        <div className="photos-heading library-heading">
+          <div className="photos-heading-copy">
+            <h1>Gallery</h1>
+            <p className="muted">{galleryCountLabel(visible)} · naturist life at home and outdoors</p>
+          </div>
+          <button
+            type="button"
+            className="photos-menu-btn"
+            aria-label="Open folders menu"
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen(true)}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 7h14M5 12h14M5 17h14" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+            </svg>
+            Folders
+          </button>
+        </div>
+      </header>
+
+      <div className="photos-layout">
+        {folders.length > 0 && (
+          <>
+            {menuOpen && (
+              <button type="button" className="photos-menu-backdrop" aria-label="Close folders menu" onClick={() => setMenuOpen(false)} />
+            )}
+            <aside className={`photos-folders${menuOpen ? ' photos-folders--open' : ''}`} aria-label="Photo folders">
+              <div className="photos-folders-head">
+                <p className="photos-folders-title">Folders</p>
+                <button type="button" className="photos-menu-close" aria-label="Close folders menu" onClick={() => setMenuOpen(false)}>
+                  ×
+                </button>
+              </div>
+              <button
+                type="button"
+                className={`photos-folder-btn${folder === 'all' ? ' photos-folder-btn--active' : ''}`}
+                onClick={() => chooseFolder('all')}
+              >
+                <span>All</span>
+                <span>{photoItems.length}</span>
+              </button>
+              <button
+                type="button"
+                className={`photos-folder-btn${folder === 'favorites' ? ' photos-folder-btn--active' : ''}`}
+                onClick={() => chooseFolder('favorites')}
+              >
+                <span>Favorites</span>
+                <span>{favorites.length}</span>
+              </button>
+              {folders.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  className={`photos-folder-btn${folder === item.id ? ' photos-folder-btn--active' : ''}`}
+                  onClick={() => chooseFolder(item.id)}
+                >
+                  <span>{item.label}</span>
+                  <span>{item.count}</span>
+                </button>
+              ))}
+            </aside>
+          </>
+        )}
+
+        <div className="photos-main">
+          {visible.length > 0 && (
+            <div className="photo-toolbar">
+              <button type="button" className="library-filter-chip" onClick={startSlideshow}>
+                Play slideshow
+              </button>
+              <button
+                type="button"
+                className={`library-filter-chip${shuffleOn ? ' library-filter-chip--active' : ''}`}
+                onClick={() => changeShuffle(!shuffleOn)}
+              >
+                Shuffle
+              </button>
+              <label className="read-speed">
+                Speed
+                <select
+                  value={speed}
+                  onChange={(event) => changeSpeed(Number(event.target.value))}
+                  aria-label="Slideshow speed"
+                >
+                  {SLIDE_SPEEDS.map((value) => (
+                    <option key={value} value={value}>
+                      {value}x
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <button
+                type="button"
+                className={`library-filter-chip${keepAwake ? ' library-filter-chip--active' : ''}`}
+                onClick={() => changeKeepAwake(!keepAwake)}
+              >
+                Keep awake
+              </button>
+            </div>
+          )}
+
+          {status === 'loading' && <p className="muted">Loading photos…</p>}
+          {status === 'error' && <p className="error">Could not load photos.</p>}
+          {status === 'ready' && visible.length === 0 && (
+            <div className="library-empty-card">
+              <h2 className="library-section-title">{folder === 'favorites' ? 'No favorite photos yet' : 'No photos found'}</h2>
+            </div>
+          )}
+
+          {visible.length > 0 && (
+            <section className="library-section">
+              <ul className="photo-grid" aria-label="Photo gallery">
+                {visible.map((item, index) => {
+                  const starred = favoriteSet.has(item.src)
+                  return (
+                    <li key={item.src} className="photo-card">
+                      <button type="button" className="photo-link-btn" onClick={() => openViewer(index)} aria-label={`Open ${item.name}`}>
+                        {isVideoItem(item) ? (
+                          <>
+                            <video
+                              className="photo-img photo-video"
+                              src={item.src}
+                              muted
+                              playsInline
+                              preload="metadata"
+                              onLoadedMetadata={showVideoFrame}
+                            />
+                            <span className="photo-video-badge" aria-hidden="true">▶</span>
+                          </>
+                        ) : (
+                          <img className="photo-img" src={item.src} alt="" loading={index < 12 ? 'eager' : 'lazy'} />
+                        )}
+                      </button>
+                      <button
+                        type="button"
+                        className={`photo-fav-btn${starred ? ' photo-fav-btn--active' : ''}`}
+                        aria-label={starred ? `Remove ${item.name} from favorites` : `Add ${item.name} to favorites`}
+                        onClick={() => toggleFavorite(item.src)}
+                      >
+                        {starred ? '★' : '☆'}
+                      </button>
+                      <div className="photo-meta">
+                        <span className="photo-meta-name">{item.name}</span>
+                        {item.folder ? <span className="photo-meta-folder muted small">{folderLabel(item.folder)}</span> : null}
+                      </div>
+                    </li>
+                  )
+                })}
+              </ul>
+            </section>
+          )}
+        </div>
+      </div>
+
+      {current && (
+        <div
+          className={`modal-backdrop photo-viewer${fullscreen ? ' photo-viewer--full' : ''}`}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Photo viewer"
+        >
+          <button type="button" className="modal-backdrop-click" aria-label="Close photo" onClick={closeViewer} />
+          <div className="photo-viewer-card">
+            <div className="photo-viewer-top">
+              <strong className="photo-viewer-title">{current.name}</strong>
+              <div className="photo-viewer-actions">
+                <button
+                  type="button"
+                  className={`read-mini-btn${favoriteSet.has(current.src) ? ' read-mini-btn--active' : ''}`}
+                  onClick={() => toggleFavorite(current.src)}
+                >
+                  {favoriteSet.has(current.src) ? '★ Favorite' : '☆ Favorite'}
+                </button>
+                <label className="read-speed">
+                  Speed
+                  <select
+                    value={speed}
+                    onChange={(event) => changeSpeed(Number(event.target.value))}
+                    aria-label="Slideshow speed"
+                  >
+                    {SLIDE_SPEEDS.map((value) => (
+                      <option key={value} value={value}>
+                        {value}x
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <button type="button" className="read-mini-btn" onClick={() => setPlaying((value) => !value)}>
+                  {playing ? 'Pause' : 'Play'}
+                </button>
+                <button
+                  type="button"
+                  className={`read-mini-btn${fullscreen ? ' read-mini-btn--active' : ''}`}
+                  onClick={() => setFullscreen((value) => !value)}
+                >
+                  {fullscreen ? 'Exit full screen' : 'Full screen'}
+                </button>
+                <button type="button" className="read-mini-btn" onClick={closeViewer}>
+                  Close
+                </button>
+              </div>
+            </div>
+            <div
+              className="photo-viewer-body"
+              onTouchStart={(event) => {
+                touchX.current = event.changedTouches[0]?.clientX ?? null
+              }}
+              onTouchEnd={(event) => {
+                if (touchX.current == null) return
+                const delta = (event.changedTouches[0]?.clientX ?? touchX.current) - touchX.current
+                touchX.current = null
+                if (Math.abs(delta) < 50) return
+                setPlaying(false)
+                stepViewer(delta < 0 ? 1 : -1)
+              }}
+            >
+              <button
+                type="button"
+                className="read-mini-btn"
+                onClick={() => {
+                  setPlaying(false)
+                  stepViewer(-1)
+                }}
+              >
+                Prev
+              </button>
+              <div
+                className={`photo-viewer-img-wrap${isVideoItem(current) ? ' photo-viewer-img-wrap--video' : ''}`}
+                onClick={() => {
+                  if (fullscreen && !isVideoItem(current)) stepViewer(1)
+                }}
+              >
+                {isVideoItem(current) ? (
+                  <video
+                    key={current.src}
+                    ref={videoRef}
+                    className="photo-viewer-img photo-viewer-video"
+                    src={current.src}
+                    controls
+                    playsInline
+                    onEnded={() => {
+                      if (playing) stepViewer(1)
+                    }}
+                  />
+                ) : (
+                  <img key={current.src} className="photo-viewer-img" src={current.src} alt="" />
+                )}
+              </div>
+              <button
+                type="button"
+                className="read-mini-btn"
+                onClick={() => {
+                  setPlaying(false)
+                  stepViewer(1)
+                }}
+              >
+                Next
+              </button>
+            </div>
+            <p className="photo-viewer-hint muted small">
+              {viewer + 1} / {currentItems.length}
+              {fullscreen && !isVideoItem(current) ? ' · Tap photo for next' : ''}
+            </p>
+          </div>
+        </div>
+      )}
+    </main>
+  )
+}

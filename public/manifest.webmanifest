@@ -1,0 +1,22 @@
+{
+  "name": "Naked Stories",
+  "short_name": "Naked Stories",
+  "description": "Naturist stories and photos for clothes-free living, body acceptance, and time in nature.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#f6f1e7",
+  "icons": [
+    {
+      "src": "/brand-logo.png",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
