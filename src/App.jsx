@@ -4,6 +4,7 @@ import Header from './components/Header'
 import Library from './pages/Library'
 import Reader from './pages/Reader'
 import Photos from './pages/Photos'
+import Lifestyle from './pages/Lifestyle'
 
 function Shell() {
   const location = useLocation()
@@ -17,6 +18,7 @@ function Shell() {
         <div className="page-stage" key={stageKey}>
           <Routes>
             <Route path="/" element={<Library />} />
+            <Route path="/lifestyle" element={<Lifestyle />} />
             <Route path="/photos" element={<Photos />} />
             <Route path="/read/:bookId" element={<Reader />} />
             <Route path="/read/:bookId/:chapterId" element={<Reader />} />
@@ -27,6 +29,10 @@ function Shell() {
         <nav className="app-footer-nav" aria-label="Footer">
           <NavLink className="app-footer-link" to="/" end>
             Stories
+          </NavLink>
+          <span className="app-footer-sep">·</span>
+          <NavLink className="app-footer-link" to="/lifestyle">
+            Lifestyle
           </NavLink>
           <span className="app-footer-sep">·</span>
           <NavLink className="app-footer-link" to="/photos">

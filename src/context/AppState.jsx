@@ -7,8 +7,6 @@ import {
   getHighlights,
   getNotes,
   getProgressMap,
-  getRecentSearches,
-  pushRecentSearch,
   readJson,
   remapPhotoSrc,
   storageKeys,
@@ -33,7 +31,6 @@ export function AppStateProvider({ children }) {
   const [bookmarks, setBookmarks] = useState(() => getBookmarks())
   const [notes, setNotes] = useState(() => getNotes())
   const [highlights, setHighlights] = useState(() => getHighlights())
-  const [recentSearches, setRecentSearches] = useState(() => getRecentSearches())
   const [coverOverrides, setCoverOverrides] = useState(() => {
     const saved = readJson(storageKeys.covers, {})
     const next = Object.fromEntries(Object.entries(saved).map(([bookId, src]) => [bookId, remapPhotoSrc(src)]))
@@ -42,6 +39,29 @@ export function AppStateProvider({ children }) {
   })
   const [finishedIds, setFinishedIds] = useState(() => getFinishedIds())
   const [online, setOnline] = useState(() => navigator.onLine)
+
+  function applyPhotos(photoData, extraItems = []) {
+    const items = [...(photoData.items || []), ...extraItems]
+    setPhotoItems(items)
+    setPhotos(items.filter((item) => !isVideoItem(item)).map((item) => item.src).filter(Boolean))
+  }
+
+  async function loadAddedPhotos() {
+    try {
+      const res = await fetch('/api/gallery/items', { cache: 'no-store' })
+      if (!res.ok) return []
+      const data = await res.json()
+      return data.items || []
+    } catch {
+      return []
+    }
+  }
+
+  async function reloadPhotos() {
+    const res = await fetch('/photos.json', { cache: 'no-store' })
+    if (!res.ok) throw new Error('Could not refresh the gallery.')
+    applyPhotos(await res.json(), await loadAddedPhotos())
+  }
 
   useEffect(() => {
     let cancelled = false
@@ -53,8 +73,9 @@ export function AppStateProvider({ children }) {
       fetch('/photos.json', { cache: 'no-store' })
         .then((res) => (res.ok ? res.json() : { items: [] }))
         .catch(() => ({ items: [] })),
+      loadAddedPhotos(),
     ])
-      .then(([lib, photoData]) => {
+      .then(([lib, photoData, extraItems]) => {
         if (cancelled) return
         setLibrary({
           status: 'ready',
@@ -62,9 +83,7 @@ export function AppStateProvider({ children }) {
           title: lib.title || 'Naked Stories',
           error: '',
         })
-        const items = photoData.items || []
-        setPhotoItems(items)
-        setPhotos(items.filter((item) => !isVideoItem(item)).map((item) => item.src).filter(Boolean))
+        applyPhotos(photoData, extraItems)
       })
       .catch((error) => {
         if (!cancelled) {
@@ -137,10 +156,6 @@ export function AppStateProvider({ children }) {
     setNotes,
     highlights,
     setHighlights,
-    recentSearches,
-    rememberSearch(query) {
-      setRecentSearches(pushRecentSearch(query))
-    },
     covers,
     finishedIds,
     setFinishedIds,
@@ -152,6 +167,7 @@ export function AppStateProvider({ children }) {
       })
     },
     online,
+    reloadPhotos,
   }
 
   return <AppStateContext.Provider value={value}>{children}</AppStateContext.Provider>

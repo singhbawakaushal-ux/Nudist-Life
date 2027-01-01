@@ -14,81 +14,97 @@
             {
               "id": "naked-family--1",
               "title": "Chapter 1 The Myth of the Bathroom",
-              "file": "Books/Naked Family/1.docx"
+              "file": "Books/Naked Family/1.docx",
+              "words": 1563
             },
             {
               "id": "naked-family--2",
               "title": "Chapter 2 The Shared Sanctuary",
-              "file": "Books/Naked Family/2.docx"
+              "file": "Books/Naked Family/2.docx",
+              "words": 1341
             },
             {
               "id": "naked-family--3",
               "title": "Chapter 3 A New Year, A New Skin",
-              "file": "Books/Naked Family/3.docx"
+              "file": "Books/Naked Family/3.docx",
+              "words": 972
             },
             {
               "id": "naked-family--4",
               "title": "Chapter 4 The Sacred Union",
-              "file": "Books/Naked Family/4.docx"
+              "file": "Books/Naked Family/4.docx",
+              "words": 1108
             },
             {
               "id": "naked-family--5",
               "title": "Chapter 5 The Pilgrimage to Cap d’Agde",
-              "file": "Books/Naked Family/5.docx"
+              "file": "Books/Naked Family/5.docx",
+              "words": 816
             },
             {
               "id": "naked-family--6",
               "title": "Chapter 6 Sugar and Skin (The First Naked Bake)",
-              "file": "Books/Naked Family/6.docx"
+              "file": "Books/Naked Family/6.docx",
+              "words": 1304
             },
             {
               "id": "naked-family--7",
               "title": "Chapter 7 The Double Miracle (New Life, No Shame)",
-              "file": "Books/Naked Family/7.docx"
+              "file": "Books/Naked Family/7.docx",
+              "words": 1111
             },
             {
               "id": "naked-family--8",
               "title": "Chapter 8 The Naming Ceremony (Four Toddlers, No Tethers)",
-              "file": "Books/Naked Family/8.docx"
+              "file": "Books/Naked Family/8.docx",
+              "words": 859
             },
             {
               "id": "naked-family--9",
               "title": "Chapter 9 The Gurukul of the Home (Sacred Learning, Natural Living)",
-              "file": "Books/Naked Family/9.docx"
+              "file": "Books/Naked Family/9.docx",
+              "words": 825
             },
             {
               "id": "naked-family--10",
               "title": "Chapter 10 The Digital Tribe (Finding Our Voice on X)",
-              "file": "Books/Naked Family/10.docx"
+              "file": "Books/Naked Family/10.docx",
+              "words": 1014
             },
             {
               "id": "naked-family--11",
               "title": "Chapter 11 The Uninvited Guest (The Test of the Mask)",
-              "file": "Books/Naked Family/11.docx"
+              "file": "Books/Naked Family/11.docx",
+              "words": 1540
             },
             {
               "id": "naked-family--12",
               "title": "Chapter 12 The Adolescence of the Cubs (Puberty without Shame)",
-              "file": "Books/Naked Family/12.docx"
+              "file": "Books/Naked Family/12.docx",
+              "words": 1045
             },
             {
               "id": "naked-family--13",
               "title": "Chapter 13 The Mountain Oasis (The Secret Sanctuary)",
-              "file": "Books/Naked Family/13.docx"
+              "file": "Books/Naked Family/13.docx",
+              "words": 1268
             },
             {
               "id": "naked-family--14",
               "title": "Chapter 14 The First Gathering (The Secret of the Five)",
-              "file": "Books/Naked Family/14.docx"
+              "file": "Books/Naked Family/14.docx",
+              "words": 1191
             },
             {
               "id": "naked-family--15",
               "title": "Chapter 15 The Infinite Legacy (Sun, Soil, and Soul)",
-              "file": "Books/Naked Family/15.docx"
+              "file": "Books/Naked Family/15.docx",
+              "words": 1117
             }
           ]
         }
-      ]
+      ],
+      "words": 17074
     },
     {
       "id": "the-3-day-kingdom",
@@ -103,46 +119,55 @@
             {
               "id": "the-3-day-kingdom--chapter-1-the-three-day-kingdom",
               "title": "Chapter 1 The Three-Day Kingdom",
-              "file": "Books/The 3-Day Kingdom/Chapter 1 The Three-Day Kingdom.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 1 The Three-Day Kingdom.docx",
+              "words": 922
             },
             {
               "id": "the-3-day-kingdom--chapter-2-the-skin-i-live-in",
               "title": "Chapter 2 The Skin I Live In",
-              "file": "Books/The 3-Day Kingdom/Chapter 2 The Skin I Live In.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 2 The Skin I Live In.docx",
+              "words": 922
             },
             {
               "id": "the-3-day-kingdom--chapter-3-the-gospel-of-the-skin",
               "title": "Chapter 3 The Gospel of the Skin",
-              "file": "Books/The 3-Day Kingdom/Chapter 3 The Gospel of the Skin.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 3 The Gospel of the Skin.docx",
+              "words": 744
             },
             {
               "id": "the-3-day-kingdom--chapter-4-the-secret-room",
               "title": "Chapter 4 The Secret Room",
-              "file": "Books/The 3-Day Kingdom/Chapter 4 The Secret Room.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 4 The Secret Room.docx",
+              "words": 690
             },
             {
               "id": "the-3-day-kingdom--chapter-5-the-ninety-day-summer",
               "title": "Chapter 5 The Ninety-Day Summer",
-              "file": "Books/The 3-Day Kingdom/Chapter 5 The Ninety-Day Summer.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 5 The Ninety-Day Summer.docx",
+              "words": 731
             },
             {
               "id": "the-3-day-kingdom--chapter-6-the-secret-garden",
               "title": "Chapter 6 The Secret Garden",
-              "file": "Books/The 3-Day Kingdom/Chapter 6 The Secret Garden.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 6 The Secret Garden.docx",
+              "words": 716
             },
             {
               "id": "the-3-day-kingdom--chapter-7-the-thin-partition",
               "title": "Chapter 7 The Thin Partition",
-              "file": "Books/The 3-Day Kingdom/Chapter 7 The Thin Partition.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 7 The Thin Partition.docx",
+              "words": 747
             },
             {
               "id": "the-3-day-kingdom--chapter-8-the-unified-kingdom",
               "title": "Chapter 8 The Unified Kingdom",
-              "file": "Books/The 3-Day Kingdom/Chapter 8 The Unified Kingdom.docx"
+              "file": "Books/The 3-Day Kingdom/Chapter 8 The Unified Kingdom.docx",
+              "words": 704
             }
           ]
         }
-      ]
+      ],
+      "words": 6176
     },
     {
       "id": "the-ancestral-haveli",
@@ -157,91 +182,109 @@
             {
               "id": "the-ancestral-haveli--chapter-1-the-copper-key",
               "title": "Chapter 1 The Copper Key",
-              "file": "Books/The Ancestral Haveli/Chapter 1 The Copper Key.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 1 The Copper Key.docx",
+              "words": 716
             },
             {
               "id": "the-ancestral-haveli--chapter-2-the-hall-of-mirrors",
               "title": "Chapter 2 The Hall of Mirrors",
-              "file": "Books/The Ancestral Haveli/Chapter 2 The Hall of Mirrors.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 2 The Hall of Mirrors.docx",
+              "words": 669
             },
             {
               "id": "the-ancestral-haveli--chapter-3-the-first-shedding",
               "title": "Chapter 3 The First Shedding",
-              "file": "Books/The Ancestral Haveli/Chapter 3 The First Shedding.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 3 The First Shedding.docx",
+              "words": 844
             },
             {
               "id": "the-ancestral-haveli--chapter-4-the-script-of-the-sun",
               "title": "Chapter 4 The Script of the Sun",
-              "file": "Books/The Ancestral Haveli/Chapter 4 The Script of the Sun.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 4 The Script of the Sun.docx",
+              "words": 722
             },
             {
               "id": "the-ancestral-haveli--chapter-5-the-hearth-and-the-harvest",
               "title": "Chapter 5 The Hearth and the Harvest",
-              "file": "Books/The Ancestral Haveli/Chapter 5 The Hearth and the Harvest.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 5 The Hearth and the Harvest.docx",
+              "words": 686
             },
             {
               "id": "the-ancestral-haveli--chapter-6-the-emerald-mirror",
               "title": "Chapter 6 The Emerald Mirror",
-              "file": "Books/The Ancestral Haveli/Chapter 6 The Emerald Mirror.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 6 The Emerald Mirror.docx",
+              "words": 654
             },
             {
               "id": "the-ancestral-haveli--chapter-7-the-whispers-of-the-walls",
               "title": "Chapter 7 The Whispers of the Walls",
-              "file": "Books/The Ancestral Haveli/Chapter 7 The Whispers of the Walls.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 7 The Whispers of the Walls.docx",
+              "words": 612
             },
             {
               "id": "the-ancestral-haveli--chapter-8-the-skys-first-touch",
               "title": "Chapter 8 The Skys First Touch",
-              "file": "Books/The Ancestral Haveli/Chapter 8 The Skys First Touch.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 8 The Skys First Touch.docx",
+              "words": 611
             },
             {
               "id": "the-ancestral-haveli--chapter-9-the-time-capsule-in-the-pillars",
               "title": "Chapter 9 The Time Capsule in the Pillars",
-              "file": "Books/The Ancestral Haveli/Chapter 9 The Time Capsule in the Pillars.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 9 The Time Capsule in the Pillars.docx",
+              "words": 531
             },
             {
               "id": "the-ancestral-haveli--chapter-10-the-rhythm-of-the-red-stone",
               "title": "Chapter 10 The Rhythm of the Red Stone",
-              "file": "Books/The Ancestral Haveli/Chapter 10 The Rhythm of the Red Stone.docx"
+              "file": "Books/The Ancestral Haveli/Chapter 10 The Rhythm of the Red Stone.docx",
+              "words": 662
             },
             {
               "id": "the-ancestral-haveli--part-2-chapter-1-the-modern-invasion",
               "title": "Chapter 11 The Modern Invasion",
-              "file": "Books/The Ancestral Haveli/Part 2 Chapter 1 The Modern Invasion.docx"
+              "file": "Books/The Ancestral Haveli/Part 2 Chapter 1 The Modern Invasion.docx",
+              "words": 732
             },
             {
               "id": "the-ancestral-haveli--part-2-chapter-2-the-unraveling",
               "title": "Chapter 12 The Unraveling",
-              "file": "Books/The Ancestral Haveli/Part 2 Chapter 2 The Unraveling.docx"
+              "file": "Books/The Ancestral Haveli/Part 2 Chapter 2 The Unraveling.docx",
+              "words": 639
             },
             {
               "id": "the-ancestral-haveli--part-2-chapter-3-the-circle-of-truth",
               "title": "Chapter 13 The Circle of Truth",
-              "file": "Books/The Ancestral Haveli/Part 2 Chapter 3 The Circle of Truth.docx"
+              "file": "Books/The Ancestral Haveli/Part 2 Chapter 3 The Circle of Truth.docx",
+              "words": 693
             },
             {
               "id": "the-ancestral-haveli--part-2-chapter-4-the-midnight-mirror",
               "title": "Chapter 14 The Midnight Mirror",
-              "file": "Books/The Ancestral Haveli/Part 2 Chapter 4 The Midnight Mirror.docx"
+              "file": "Books/The Ancestral Haveli/Part 2 Chapter 4 The Midnight Mirror.docx",
+              "words": 709
             },
             {
               "id": "the-ancestral-haveli--part-2-chapter-5-the-bloom-of-the-second-skin",
               "title": "Chapter 15 The Bloom of the Second Skin",
-              "file": "Books/The Ancestral Haveli/Part 2 Chapter 5 The Bloom of the Second Skin.docx"
+              "file": "Books/The Ancestral Haveli/Part 2 Chapter 5 The Bloom of the Second Skin.docx",
+              "words": 607
             },
             {
               "id": "the-ancestral-haveli--part-2-chapter-6-the-great-splash",
               "title": "Chapter 16 The Great Splash",
-              "file": "Books/The Ancestral Haveli/Part 2 Chapter 6 The Great Splash.docx"
+              "file": "Books/The Ancestral Haveli/Part 2 Chapter 6 The Great Splash.docx",
+              "words": 700
             },
             {
               "id": "the-ancestral-haveli--part-2-final-chapter-the-eternal-skin",
               "title": "Part 2 Final Chapter The Eternal Skin",
-              "file": "Books/The Ancestral Haveli/Part 2 Final Chapter The Eternal Skin.docx"
+              "file": "Books/The Ancestral Haveli/Part 2 Final Chapter The Eternal Skin.docx",
+              "words": 627
             }
           ]
         }
-      ]
+      ],
+      "words": 11414
     },
     {
       "id": "the-covid-catalyst",
@@ -256,71 +299,85 @@
             {
               "id": "the-covid-catalyst--chapter-1-the-invisible-walls",
               "title": "Chapter 1 The Invisible Walls",
-              "file": "Books/The COVID Catalyst/Chapter 1 The Invisible Walls.docx"
+              "file": "Books/The COVID Catalyst/Chapter 1 The Invisible Walls.docx",
+              "words": 1559
             },
             {
               "id": "the-covid-catalyst--chapter-2-the-performance-of-the-shirt",
               "title": "Chapter 2 The Performance of the Shirt",
-              "file": "Books/The COVID Catalyst/Chapter 2 The Performance of the Shirt.docx"
+              "file": "Books/The COVID Catalyst/Chapter 2 The Performance of the Shirt.docx",
+              "words": 1159
             },
             {
               "id": "the-covid-catalyst--chapter-3-the-logic-of-the-skin",
               "title": "Chapter 3 The Logic of the Skin",
-              "file": "Books/The COVID Catalyst/Chapter 3 The Logic of the Skin.docx"
+              "file": "Books/The COVID Catalyst/Chapter 3 The Logic of the Skin.docx",
+              "words": 764
             },
             {
               "id": "the-covid-catalyst--chapter-4-the-zero-friction-zone",
               "title": "Chapter 4 The Zero-Friction Zone",
-              "file": "Books/The COVID Catalyst/Chapter 4 The Zero-Friction Zone.docx"
+              "file": "Books/The COVID Catalyst/Chapter 4 The Zero-Friction Zone.docx",
+              "words": 1026
             },
             {
               "id": "the-covid-catalyst--chapter-5-the-global-canvas",
               "title": "Chapter 5 The Global Canvas",
-              "file": "Books/The COVID Catalyst/Chapter 5 The Global Canvas.docx"
+              "file": "Books/The COVID Catalyst/Chapter 5 The Global Canvas.docx",
+              "words": 1208
             },
             {
               "id": "the-covid-catalyst--chapter-6-the-digital-sanctuary",
               "title": "Chapter 6 The Digital Sanctuary",
-              "file": "Books/The COVID Catalyst/Chapter 6 The Digital Sanctuary.docx"
+              "file": "Books/The COVID Catalyst/Chapter 6 The Digital Sanctuary.docx",
+              "words": 992
             },
             {
               "id": "the-covid-catalyst--chapter-7-the-unmasked-soul",
               "title": "Chapter 7 The Unmasked Soul",
-              "file": "Books/The COVID Catalyst/Chapter 7 The Unmasked Soul.docx"
+              "file": "Books/The COVID Catalyst/Chapter 7 The Unmasked Soul.docx",
+              "words": 957
             },
             {
               "id": "the-covid-catalyst--part-2-chapter-1-the-digital-border",
               "title": "Chapter 8 The Digital Border",
-              "file": "Books/The COVID Catalyst/Part 2 Chapter 1 The Digital Border.docx"
+              "file": "Books/The COVID Catalyst/Part 2 Chapter 1 The Digital Border.docx",
+              "words": 1022
             },
             {
               "id": "the-covid-catalyst--part-2-chapter-2-the-final-anatomy",
               "title": "Chapter 9 The Final Anatomy",
-              "file": "Books/The COVID Catalyst/Part 2 Chapter 2 The Final Anatomy.docx"
+              "file": "Books/The COVID Catalyst/Part 2 Chapter 2 The Final Anatomy.docx",
+              "words": 1182
             },
             {
               "id": "the-covid-catalyst--part-2-chapter-3-the-monsoon-awakening",
               "title": "Chapter 10 The Monsoon Awakening",
-              "file": "Books/The COVID Catalyst/Part 2 Chapter 3 The Monsoon Awakening.docx"
+              "file": "Books/The COVID Catalyst/Part 2 Chapter 3 The Monsoon Awakening.docx",
+              "words": 1063
             },
             {
               "id": "the-covid-catalyst--part-2-chapter-4-the-expanding-circle",
               "title": "Chapter 11 The Expanding Circle",
-              "file": "Books/The COVID Catalyst/Part 2 Chapter 4 The Expanding Circle.docx"
+              "file": "Books/The COVID Catalyst/Part 2 Chapter 4 The Expanding Circle.docx",
+              "words": 1067
             },
             {
               "id": "the-covid-catalyst--part-2-chapter-5-the-growing-republic",
               "title": "Chapter 12 The Growing Republic",
-              "file": "Books/The COVID Catalyst/Part 2 Chapter 5 The Growing Republic.docx"
+              "file": "Books/The COVID Catalyst/Part 2 Chapter 5 The Growing Republic.docx",
+              "words": 1033
             },
             {
               "id": "the-covid-catalyst--part-2-chapter-6-the-ancestral-truth",
               "title": "Chapter 13 The Ancestral Truth",
-              "file": "Books/The COVID Catalyst/Part 2 Chapter 6 The Ancestral Truth.docx"
+              "file": "Books/The COVID Catalyst/Part 2 Chapter 6 The Ancestral Truth.docx",
+              "words": 903
             }
           ]
         }
-      ]
+      ],
+      "words": 13935
     },
     {
       "id": "the-glass-divide",
@@ -335,46 +392,55 @@
             {
               "id": "the-glass-divide--chapter-1-the-glass-divider",
               "title": "Chapter 1 The Glass Divider",
-              "file": "Books/The Glass Divide/Chapter 1 The Glass Divider.docx"
+              "file": "Books/The Glass Divide/Chapter 1 The Glass Divider.docx",
+              "words": 675
             },
             {
               "id": "the-glass-divide--chapter-2-the-table-of-transparency",
               "title": "Chapter 2 The Table of Transparency",
-              "file": "Books/The Glass Divide/Chapter 2 The Table of Transparency.docx"
+              "file": "Books/The Glass Divide/Chapter 2 The Table of Transparency.docx",
+              "words": 1091
             },
             {
               "id": "the-glass-divide--chapter-3-the-winter-solstice-of-skin",
               "title": "Chapter 3 The Winter Solstice of Skin",
-              "file": "Books/The Glass Divide/Chapter 3 The Winter Solstice of Skin.docx"
+              "file": "Books/The Glass Divide/Chapter 3 The Winter Solstice of Skin.docx",
+              "words": 968
             },
             {
               "id": "the-glass-divide--chapter-4-the-architecture-of-honesty",
               "title": "Chapter 4 The Architecture of Honesty",
-              "file": "Books/The Glass Divide/Chapter 4 The Architecture of Honesty.docx"
+              "file": "Books/The Glass Divide/Chapter 4 The Architecture of Honesty.docx",
+              "words": 1040
             },
             {
               "id": "the-glass-divide--chapter-5-the-pulse-of-presence",
               "title": "Chapter 5 The Pulse of Presence",
-              "file": "Books/The Glass Divide/Chapter 5 The Pulse of Presence.docx"
+              "file": "Books/The Glass Divide/Chapter 5 The Pulse of Presence.docx",
+              "words": 1099
             },
             {
               "id": "the-glass-divide--chapter-6-the-festival-of-form",
               "title": "Chapter 6 The Festival of Form",
-              "file": "Books/The Glass Divide/Chapter 6 The Festival of Form.docx"
+              "file": "Books/The Glass Divide/Chapter 6 The Festival of Form.docx",
+              "words": 1009
             },
             {
               "id": "the-glass-divide--chapter-7-the-fractured-reflection",
               "title": "Chapter 7 The Fractured Reflection",
-              "file": "Books/The Glass Divide/Chapter 7 The Fractured Reflection.docx"
+              "file": "Books/The Glass Divide/Chapter 7 The Fractured Reflection.docx",
+              "words": 1065
             },
             {
               "id": "the-glass-divide--chapter-8-the-roots-of-the-aetheria",
               "title": "Chapter 8 The Roots of the Aetheria",
-              "file": "Books/The Glass Divide/Chapter 8 The Roots of the Aetheria.docx"
+              "file": "Books/The Glass Divide/Chapter 8 The Roots of the Aetheria.docx",
+              "words": 832
             }
           ]
         }
-      ]
+      ],
+      "words": 7779
     },
     {
       "id": "the-grandfather-s-gate",
@@ -389,96 +455,115 @@
             {
               "id": "the-grandfather-s-gate--chapter-1-the-weight-of-the-city",
               "title": "Chapter 1 The Weight of the City",
-              "file": "Books/The Grandfather’s Gate/Chapter 1 The Weight of the City.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 1 The Weight of the City.docx",
+              "words": 854
             },
             {
               "id": "the-grandfather-s-gate--chapter-2-the-transition",
               "title": "Chapter 2 The Transition",
-              "file": "Books/The Grandfather’s Gate/Chapter 2 The Transition.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 2 The Transition.docx",
+              "words": 314
             },
             {
               "id": "the-grandfather-s-gate--chapter-3-the-sanctuary-of-shekhawat",
               "title": "Chapter 3 The Sanctuary of Shekhawat",
-              "file": "Books/The Grandfather’s Gate/Chapter 3 The Sanctuary of Shekhawat.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 3 The Sanctuary of Shekhawat.docx",
+              "words": 1314
             },
             {
               "id": "the-grandfather-s-gate--chapter-4-the-heat-of-the-truth",
               "title": "Chapter 4 The Heat of the Truth",
-              "file": "Books/The Grandfather’s Gate/Chapter 4 The Heat of the Truth.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 4 The Heat of the Truth.docx",
+              "words": 893
             },
             {
               "id": "the-grandfather-s-gate--chapter-5-the-weightless-horizon",
               "title": "Chapter 5 The Weightless Horizon",
-              "file": "Books/The Grandfather’s Gate/Chapter 5 The Weightless Horizon.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 5 The Weightless Horizon.docx",
+              "words": 896
             },
             {
               "id": "the-grandfather-s-gate--chapter-6-the-digital-fortress",
               "title": "Chapter 6 The Digital Fortress",
-              "file": "Books/The Grandfather’s Gate/Chapter 6 The Digital Fortress.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 6 The Digital Fortress.docx",
+              "words": 732
             },
             {
               "id": "the-grandfather-s-gate--chapter-7-the-canopy-of-stars",
               "title": "Chapter 7 The Canopy of Stars",
-              "file": "Books/The Grandfather’s Gate/Chapter 7 The Canopy of Stars.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 7 The Canopy of Stars.docx",
+              "words": 944
             },
             {
               "id": "the-grandfather-s-gate--chapter-8-the-remote-sanctuary",
               "title": "Chapter 8 The Remote Sanctuary",
-              "file": "Books/The Grandfather’s Gate/Chapter 8 The Remote Sanctuary.docx"
+              "file": "Books/The Grandfather’s Gate/Chapter 8 The Remote Sanctuary.docx",
+              "words": 838
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-1-the-request",
               "title": "Chapter 9 The Request",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 1 The Request.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 1 The Request.docx",
+              "words": 1548
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-2-the-family-code",
               "title": "Chapter 10 The Family Code",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 2 The Family Code.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 2 The Family Code.docx",
+              "words": 955
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-3-the-full-circle",
               "title": "Chapter 11 The Full Circle",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 3 The Full Circle.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 3 The Full Circle.docx",
+              "words": 867
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-4-the-digital-oasis",
               "title": "Chapter 12 The Digital Oasis",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 4 The Digital Oasis.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 4 The Digital Oasis.docx",
+              "words": 787
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-5-the-vanguard-of-the-old-guard",
               "title": "Chapter 13 The Vanguard of the old Guard",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 5 The Vanguard of the old Guard.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 5 The Vanguard of the old Guard.docx",
+              "words": 720
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-6-the-weight-of-the-crown",
               "title": "Chapter 14 The Weight of the Crown",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 6 The Weight of the Crown.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 6 The Weight of the Crown.docx",
+              "words": 778
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-7-the-quiet-resistance",
               "title": "Chapter 15 The Quiet Resistance",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 7 The Quiet Resistance.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 7 The Quiet Resistance.docx",
+              "words": 782
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-8-the-empty-silk",
               "title": "Chapter 16 The Empty Silk",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 8 The Empty Silk.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 8 The Empty Silk.docx",
+              "words": 903
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-9-the-final-armor",
               "title": "Chapter 17 The Final Armor",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 9 The Final Armor.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 9 The Final Armor.docx",
+              "words": 737
             },
             {
               "id": "the-grandfather-s-gate--part-2-chapter-10-the-table-of-truth",
               "title": "Chapter 18 The Table of Truth",
-              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 10 The Table of Truth.docx"
+              "file": "Books/The Grandfather’s Gate/Part 2 Chapter 10 The Table of Truth.docx",
+              "words": 681
             }
           ]
         }
-      ]
+      ],
+      "words": 15543
     },
     {
       "id": "the-naked-haveli",
@@ -493,66 +578,79 @@
             {
               "id": "the-naked-haveli--chapter-1-the-sandstone-boundary",
               "title": "Chapter 1 The Sandstone Boundary",
-              "file": "Books/The Naked Haveli/Chapter 1 The Sandstone Boundary.docx"
+              "file": "Books/The Naked Haveli/Chapter 1 The Sandstone Boundary.docx",
+              "words": 942
             },
             {
               "id": "the-naked-haveli--chapter-2-the-logic-of-the-rooftop",
               "title": "Chapter 2 The Logic of the Rooftop",
-              "file": "Books/The Naked Haveli/Chapter 2 The Logic of the Rooftop.docx"
+              "file": "Books/The Naked Haveli/Chapter 2 The Logic of the Rooftop.docx",
+              "words": 960
             },
             {
               "id": "the-naked-haveli--chapter-3-the-shattered-mask",
               "title": "Chapter 3 The Shattered Mask",
-              "file": "Books/The Naked Haveli/Chapter 3 The Shattered Mask.docx"
+              "file": "Books/The Naked Haveli/Chapter 3 The Shattered Mask.docx",
+              "words": 1153
             },
             {
               "id": "the-naked-haveli--chapter-4-the-natural-rhythm",
               "title": "Chapter 4 The Natural Rhythm",
-              "file": "Books/The Naked Haveli/Chapter 4 The Natural Rhythm.docx"
+              "file": "Books/The Naked Haveli/Chapter 4 The Natural Rhythm.docx",
+              "words": 813
             },
             {
               "id": "the-naked-haveli--chapter-5-the-digital-atman",
               "title": "Chapter 5 The Digital Atman",
-              "file": "Books/The Naked Haveli/Chapter 5 The Digital Atman.docx"
+              "file": "Books/The Naked Haveli/Chapter 5 The Digital Atman.docx",
+              "words": 1083
             },
             {
               "id": "the-naked-haveli--chapter-6-the-digital-sanctuary",
               "title": "Chapter 6 The Digital Sanctuary",
-              "file": "Books/The Naked Haveli/Chapter 6 The Digital Sanctuary.docx"
+              "file": "Books/The Naked Haveli/Chapter 6 The Digital Sanctuary.docx",
+              "words": 1256
             },
             {
               "id": "the-naked-haveli--chapter-7-the-northern-thread",
               "title": "Chapter 7 The Northern Thread",
-              "file": "Books/The Naked Haveli/Chapter 7 The Northern Thread.docx"
+              "file": "Books/The Naked Haveli/Chapter 7 The Northern Thread.docx",
+              "words": 953
             },
             {
               "id": "the-naked-haveli--chapter-8-the-convergence-of-the-bare-truth",
               "title": "Chapter 8 The Convergence of the Bare Truth",
-              "file": "Books/The Naked Haveli/Chapter 8 The Convergence of the Bare Truth.docx"
+              "file": "Books/The Naked Haveli/Chapter 8 The Convergence of the Bare Truth.docx",
+              "words": 961
             },
             {
               "id": "the-naked-haveli--chapter-9-the-ancestral-blessing",
               "title": "Chapter 9 The Ancestral Blessing",
-              "file": "Books/The Naked Haveli/Chapter 9 The Ancestral Blessing.docx"
+              "file": "Books/The Naked Haveli/Chapter 9 The Ancestral Blessing.docx",
+              "words": 869
             },
             {
               "id": "the-naked-haveli--chapter-10-the-transparent-vivah",
               "title": "Chapter 10 The Transparent Vivah",
-              "file": "Books/The Naked Haveli/Chapter 10 The Transparent Vivah.docx"
+              "file": "Books/The Naked Haveli/Chapter 10 The Transparent Vivah.docx",
+              "words": 769
             },
             {
               "id": "the-naked-haveli--chapter-11-the-unified-clan",
               "title": "Chapter 11 The Unified Clan",
-              "file": "Books/The Naked Haveli/Chapter 11 The Unified Clan.docx"
+              "file": "Books/The Naked Haveli/Chapter 11 The Unified Clan.docx",
+              "words": 1026
             },
             {
               "id": "the-naked-haveli--chapter-12-the-fourth-generation",
               "title": "Chapter 12 The Fourth Generation",
-              "file": "Books/The Naked Haveli/Chapter 12 The Fourth Generation.docx"
+              "file": "Books/The Naked Haveli/Chapter 12 The Fourth Generation.docx",
+              "words": 1135
             }
           ]
         }
-      ]
+      ],
+      "words": 11920
     },
     {
       "id": "the-only-one-who-remembers",
@@ -567,46 +665,55 @@
             {
               "id": "the-only-one-who-remembers--chapter-1-the-delivery-of",
               "title": "Chapter 1 The Delivery of",
-              "file": "Books/The Only One Who Remembers/Chapter 1 The Delivery of.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 1 The Delivery of.docx",
+              "words": 656
             },
             {
               "id": "the-only-one-who-remembers--chapter-2-the-great-erasure",
               "title": "Chapter 2 The Great Erasure",
-              "file": "Books/The Only One Who Remembers/Chapter 2 The Great Erasure.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 2 The Great Erasure.docx",
+              "words": 694
             },
             {
               "id": "the-only-one-who-remembers--chapter-3-the-hallways-of",
               "title": "Chapter 3 The Hallways of",
-              "file": "Books/The Only One Who Remembers/Chapter 3 The Hallways of.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 3 The Hallways of.docx",
+              "words": 589
             },
             {
               "id": "the-only-one-who-remembers--chapter-4-the-kinetic-truth",
               "title": "Chapter 4 The Kinetic Truth",
-              "file": "Books/The Only One Who Remembers/Chapter 4 The Kinetic Truth.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 4 The Kinetic Truth.docx",
+              "words": 622
             },
             {
               "id": "the-only-one-who-remembers--chapter-5-the-market-of",
               "title": "Chapter 5 The Market of",
-              "file": "Books/The Only One Who Remembers/Chapter 5 The Market of.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 5 The Market of.docx",
+              "words": 640
             },
             {
               "id": "the-only-one-who-remembers--chapter-6-the-artifact-of",
               "title": "Chapter 6 The Artifact of",
-              "file": "Books/The Only One Who Remembers/Chapter 6 The Artifact of.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 6 The Artifact of.docx",
+              "words": 672
             },
             {
               "id": "the-only-one-who-remembers--chapter-7-the-journey-to",
               "title": "Chapter 7 The Journey to",
-              "file": "Books/The Only One Who Remembers/Chapter 7 The Journey to.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 7 The Journey to.docx",
+              "words": 216
             },
             {
               "id": "the-only-one-who-remembers--chapter-8-the-festival-of",
               "title": "Chapter 8 The Festival of",
-              "file": "Books/The Only One Who Remembers/Chapter 8 The Festival of.docx"
+              "file": "Books/The Only One Who Remembers/Chapter 8 The Festival of.docx",
+              "words": 257
             }
           ]
         }
-      ]
+      ],
+      "words": 4346
     },
     {
       "id": "the-second-skin",
@@ -621,76 +728,91 @@
             {
               "id": "the-second-skin--chapter-1-the-weight-of-the-atmosphere",
               "title": "Chapter 1 The Weight of. the Atmosphere",
-              "file": "Books/The Second Skin/Chapter 1 The Weight of. the Atmosphere.docx"
+              "file": "Books/The Second Skin/Chapter 1 The Weight of. the Atmosphere.docx",
+              "words": 1290
             },
             {
               "id": "the-second-skin--chapter-2-the-domestic-frontier",
               "title": "Chapter 2 The Domestic Frontier",
-              "file": "Books/The Second Skin/Chapter 2 The Domestic Frontier.docx"
+              "file": "Books/The Second Skin/Chapter 2 The Domestic Frontier.docx",
+              "words": 1202
             },
             {
               "id": "the-second-skin--chapter-3-the-thermal-equilibrium",
               "title": "Chapter 3 The Thermal Equilibrium",
-              "file": "Books/The Second Skin/Chapter 3 The Thermal Equilibrium.docx"
+              "file": "Books/The Second Skin/Chapter 3 The Thermal Equilibrium.docx",
+              "words": 1019
             },
             {
               "id": "the-second-skin--chapter-4-the-shore-of-the-new-world",
               "title": "Chapter 4 The Shore of the New World",
-              "file": "Books/The Second Skin/Chapter 4 The Shore of the New World.docx"
+              "file": "Books/The Second Skin/Chapter 4 The Shore of the New World.docx",
+              "words": 1003
             },
             {
               "id": "the-second-skin--chapter-5-the-architecture-of-two",
               "title": "Chapter 5 The Architecture of Two",
-              "file": "Books/The Second Skin/Chapter 5 The Architecture of Two.docx"
+              "file": "Books/The Second Skin/Chapter 5 The Architecture of Two.docx",
+              "words": 998
             },
             {
               "id": "the-second-skin--chapter-6-the-covenant-of-lightdocx",
               "title": "Chapter 6 The Covenant of. Lightdocx",
-              "file": "Books/The Second Skin/Chapter 6 The Covenant of. Lightdocx.docx"
+              "file": "Books/The Second Skin/Chapter 6 The Covenant of. Lightdocx.docx",
+              "words": 818
             },
             {
               "id": "the-second-skin--chapter-7-the-inheritance-of-light",
               "title": "Chapter 7 The Inheritance of Light",
-              "file": "Books/The Second Skin/Chapter 7 The Inheritance of Light.docx"
+              "file": "Books/The Second Skin/Chapter 7 The Inheritance of Light.docx",
+              "words": 1119
             },
             {
               "id": "the-second-skin--chapter-8-the-mediterranean-masterclass",
               "title": "Chapter 8 The Mediterranean Masterclass",
-              "file": "Books/The Second Skin/Chapter 8 The Mediterranean Masterclass.docx"
+              "file": "Books/The Second Skin/Chapter 8 The Mediterranean Masterclass.docx",
+              "words": 1084
             },
             {
               "id": "the-second-skin--part-2-chapter-1-the-double-blessing",
               "title": "Chapter 9 The Double Blessing",
-              "file": "Books/The Second Skin/Part 2 Chapter 1 The Double Blessing.docx"
+              "file": "Books/The Second Skin/Part 2 Chapter 1 The Double Blessing.docx",
+              "words": 978
             },
             {
               "id": "the-second-skin--part-2-chapter-2-the-academy-of-the-sun",
               "title": "Chapter 10 The Academy of the Sun",
-              "file": "Books/The Second Skin/Part 2 Chapter 2 The Academy of the Sun.docx"
+              "file": "Books/The Second Skin/Part 2 Chapter 2 The Academy of the Sun.docx",
+              "words": 697
             },
             {
               "id": "the-second-skin--part-2-chapter-3-the-architecture-of-identity",
               "title": "Chapter 11 The Architecture of Identity",
-              "file": "Books/The Second Skin/Part 2 Chapter 3 The Architecture of Identity.docx"
+              "file": "Books/The Second Skin/Part 2 Chapter 3 The Architecture of Identity.docx",
+              "words": 804
             },
             {
               "id": "the-second-skin--part-2-chapter-4-the-glass-lens",
               "title": "Chapter 12 The Glass Lens",
-              "file": "Books/The Second Skin/Part 2 Chapter 4 The Glass Lens.docx"
+              "file": "Books/The Second Skin/Part 2 Chapter 4 The Glass Lens.docx",
+              "words": 761
             },
             {
               "id": "the-second-skin--part-2-chapter-5-the-glass-symmetry",
               "title": "Chapter 13 The Glass Symmetry",
-              "file": "Books/The Second Skin/Part 2 Chapter 5 The Glass Symmetry.docx"
+              "file": "Books/The Second Skin/Part 2 Chapter 5 The Glass Symmetry.docx",
+              "words": 607
             },
             {
               "id": "the-second-skin--part-2-chapter-6-the-infinite-cycle",
               "title": "Chapter 14 The Infinite Cycle",
-              "file": "Books/The Second Skin/Part 2 Chapter 6 The Infinite Cycle.docx"
+              "file": "Books/The Second Skin/Part 2 Chapter 6 The Infinite Cycle.docx",
+              "words": 651
             }
           ]
         }
-      ]
+      ],
+      "words": 13031
     },
     {
       "id": "the-silicon-ashram",
@@ -705,56 +827,67 @@
             {
               "id": "the-silicon-ashram--chapter-1-the-boiling-point",
               "title": "Chapter 1 The Boiling Point",
-              "file": "Books/The Silicon Ashram/Chapter 1 The Boiling Point.docx"
+              "file": "Books/The Silicon Ashram/Chapter 1 The Boiling Point.docx",
+              "words": 1127
             },
             {
               "id": "the-silicon-ashram--chapter-2-the-gateway-to-zero",
               "title": "Chapter 2 The Gateway to Zero",
-              "file": "Books/The Silicon Ashram/Chapter 2 The Gateway to Zero.docx"
+              "file": "Books/The Silicon Ashram/Chapter 2 The Gateway to Zero.docx",
+              "words": 773
             },
             {
               "id": "the-silicon-ashram--chapter-3-the-first-night",
               "title": "Chapter 3 The First Night",
-              "file": "Books/The Silicon Ashram/Chapter 3 The First Night.docx"
+              "file": "Books/The Silicon Ashram/Chapter 3 The First Night.docx",
+              "words": 1079
             },
             {
               "id": "the-silicon-ashram--chapter-4-the-river-and-the-golden-shield",
               "title": "Chapter 4 The River and the Golden Shield",
-              "file": "Books/The Silicon Ashram/Chapter 4 The River and the Golden Shield.docx"
+              "file": "Books/The Silicon Ashram/Chapter 4 The River and the Golden Shield.docx",
+              "words": 1284
             },
             {
               "id": "the-silicon-ashram--chapter-5-the-pulse-of-the-earth",
               "title": "Chapter 5 The Pulse of the Earth",
-              "file": "Books/The Silicon Ashram/Chapter 5 The Pulse of the Earth.docx"
+              "file": "Books/The Silicon Ashram/Chapter 5 The Pulse of the Earth.docx",
+              "words": 790
             },
             {
               "id": "the-silicon-ashram--chapter-6-the-silver-monsoon",
               "title": "Chapter 6 The Silver Monsoon",
-              "file": "Books/The Silicon Ashram/Chapter 6 The Silver Monsoon.docx"
+              "file": "Books/The Silicon Ashram/Chapter 6 The Silver Monsoon.docx",
+              "words": 841
             },
             {
               "id": "the-silicon-ashram--chapter-7-the-fire-of-truth",
               "title": "Chapter 7 The Fire of Truth",
-              "file": "Books/The Silicon Ashram/Chapter 7 The Fire of Truth.docx"
+              "file": "Books/The Silicon Ashram/Chapter 7 The Fire of Truth.docx",
+              "words": 801
             },
             {
               "id": "the-silicon-ashram--chapter-8-the-ascent-to-shunya",
               "title": "Chapter 8 The Ascent to Shunya",
-              "file": "Books/The Silicon Ashram/Chapter 8 The Ascent to Shunya.docx"
+              "file": "Books/The Silicon Ashram/Chapter 8 The Ascent to Shunya.docx",
+              "words": 716
             },
             {
               "id": "the-silicon-ashram--chapter-9-the-ghost-of-the-city",
               "title": "Chapter 9 The Ghost of the City",
-              "file": "Books/The Silicon Ashram/Chapter 9 The Ghost of the City.docx"
+              "file": "Books/The Silicon Ashram/Chapter 9 The Ghost of the City.docx",
+              "words": 1106
             },
             {
               "id": "the-silicon-ashram--chapter-10-the-eternal-shunya",
               "title": "Chapter 10 The Eternal Shunya",
-              "file": "Books/The Silicon Ashram/Chapter 10 The Eternal Shunya.docx"
+              "file": "Books/The Silicon Ashram/Chapter 10 The Eternal Shunya.docx",
+              "words": 848
             }
           ]
         }
-      ]
+      ],
+      "words": 9365
     },
     {
       "id": "bare-at-home",
@@ -769,46 +902,55 @@
             {
               "id": "bare-at-home--chapter-1-beyond-the-front-yard",
               "title": "Chapter 1 Beyond the Front Yard",
-              "file": "Books/Bare at Home/Chapter 1 Beyond the Front Yard.docx"
+              "file": "Books/Bare at Home/Chapter 1 Beyond the Front Yard.docx",
+              "words": 985
             },
             {
               "id": "bare-at-home--chapter-2-seven-days-of-summer",
               "title": "Chapter 2 Seven Days of Summer",
-              "file": "Books/Bare at Home/Chapter 2 Seven Days of Summer.docx"
+              "file": "Books/Bare at Home/Chapter 2 Seven Days of Summer.docx",
+              "words": 773
             },
             {
               "id": "bare-at-home--chapter-3-highway-west",
               "title": "Chapter 3 Highway West",
-              "file": "Books/Bare at Home/Chapter 3 Highway West.docx"
+              "file": "Books/Bare at Home/Chapter 3 Highway West.docx",
+              "words": 1174
             },
             {
               "id": "bare-at-home--chapter-4-forty-minutes-early",
               "title": "Chapter 4 Forty Minutes Early",
-              "file": "Books/Bare at Home/Chapter 4 Forty Minutes Early.docx"
+              "file": "Books/Bare at Home/Chapter 4 Forty Minutes Early.docx",
+              "words": 807
             },
             {
               "id": "bare-at-home--chapter-5-free-birds",
               "title": "Chapter 5 Free Birds",
-              "file": "Books/Bare at Home/Chapter 5 Free Birds.docx"
+              "file": "Books/Bare at Home/Chapter 5 Free Birds.docx",
+              "words": 961
             },
             {
               "id": "bare-at-home--chapter-6-two-months-of-sunlight",
               "title": "Chapter 6 Two Months of Sunlight",
-              "file": "Books/Bare at Home/Chapter 6 Two Months of Sunlight.docx"
+              "file": "Books/Bare at Home/Chapter 6 Two Months of Sunlight.docx",
+              "words": 912
             },
             {
               "id": "bare-at-home--chapter-7-borders-and-open-sky",
               "title": "Chapter 7 Borders and Open Sky",
-              "file": "Books/Bare at Home/Chapter 7 Borders and Open Sky.docx"
+              "file": "Books/Bare at Home/Chapter 7 Borders and Open Sky.docx",
+              "words": 852
             },
             {
               "id": "bare-at-home--chapter-8-where-the-tide-meets-the-house",
               "title": "Chapter 8 Where the Tide Meets the House",
-              "file": "Books/Bare at Home/Chapter 8 Where the Tide Meets the House.docx"
+              "file": "Books/Bare at Home/Chapter 8 Where the Tide Meets the House.docx",
+              "words": 519
             }
           ]
         }
-      ]
+      ],
+      "words": 6983
     },
     {
       "id": "new-neighbours",
@@ -823,56 +965,67 @@
             {
               "id": "new-neighbours--chapter-1-the-new-neighbours",
               "title": "Chapter 1 The New Neighbours",
-              "file": "Books/New Neighbours/Chapter 1 The New Neighbours.docx"
+              "file": "Books/New Neighbours/Chapter 1 The New Neighbours.docx",
+              "words": 1477
             },
             {
               "id": "new-neighbours--chapter-2-a-changing-routine",
               "title": "Chapter 2 A Changing Routine",
-              "file": "Books/New Neighbours/Chapter 2 A Changing Routine.docx"
+              "file": "Books/New Neighbours/Chapter 2 A Changing Routine.docx",
+              "words": 1451
             },
             {
               "id": "new-neighbours--chapter-3-dinner-at-the-neighbours",
               "title": "Chapter 3 Dinner at the Neighbours",
-              "file": "Books/New Neighbours/Chapter 3 Dinner at the Neighbours.docx"
+              "file": "Books/New Neighbours/Chapter 3 Dinner at the Neighbours.docx",
+              "words": 1199
             },
             {
               "id": "new-neighbours--chapter-4-a-week-of-freedom",
               "title": "Chapter 4 A Week of Freedom",
-              "file": "Books/New Neighbours/Chapter 4 A Week of Freedom.docx"
+              "file": "Books/New Neighbours/Chapter 4 A Week of Freedom.docx",
+              "words": 1143
             },
             {
               "id": "new-neighbours--chapter-5-an-afternoon-together",
               "title": "Chapter 5 An Afternoon Together",
-              "file": "Books/New Neighbours/Chapter 5 An Afternoon Together.docx"
+              "file": "Books/New Neighbours/Chapter 5 An Afternoon Together.docx",
+              "words": 1013
             },
             {
               "id": "new-neighbours--chapter-6-a-morning-together",
               "title": "Chapter 6 A Morning Together",
-              "file": "Books/New Neighbours/Chapter 6 A Morning Together.docx"
+              "file": "Books/New Neighbours/Chapter 6 A Morning Together.docx",
+              "words": 1170
             },
             {
               "id": "new-neighbours--chapter-7-stories-from-another-life",
               "title": "Chapter 7 Stories from Another Life",
-              "file": "Books/New Neighbours/Chapter 7 Stories from Another Life.docx"
+              "file": "Books/New Neighbours/Chapter 7 Stories from Another Life.docx",
+              "words": 1072
             },
             {
               "id": "new-neighbours--chapter-8-unexpected-company",
               "title": "Chapter 8 Unexpected Company",
-              "file": "Books/New Neighbours/Chapter 8 Unexpected Company.docx"
+              "file": "Books/New Neighbours/Chapter 8 Unexpected Company.docx",
+              "words": 1163
             },
             {
               "id": "new-neighbours--chapter-9-beyond-familiar-boundaries",
               "title": "Chapter 9 Beyond Familiar Boundaries",
-              "file": "Books/New Neighbours/Chapter 9 Beyond Familiar Boundaries.docx"
+              "file": "Books/New Neighbours/Chapter 9 Beyond Familiar Boundaries.docx",
+              "words": 1113
             },
             {
               "id": "new-neighbours--chapter-10-life-goes-on",
               "title": "Chapter 10 Life Goes On",
-              "file": "Books/New Neighbours/Chapter 10 Life Goes On.docx"
+              "file": "Books/New Neighbours/Chapter 10 Life Goes On.docx",
+              "words": 989
             }
           ]
         }
-      ]
+      ],
+      "words": 11790
     },
     {
       "id": "at-home-my-skin",
@@ -887,46 +1040,55 @@
             {
               "id": "at-home-my-skin--chapter-1-own-space",
               "title": "Chapter 1 Own Space",
-              "file": "Books/At Home My Skin/Chapter 1 Own Space.docx"
+              "file": "Books/At Home My Skin/Chapter 1 Own Space.docx",
+              "words": 813
             },
             {
               "id": "at-home-my-skin--chapter-2-march-2020",
               "title": "Chapter 2 March 2020",
-              "file": "Books/At Home My Skin/Chapter 2 March 2020.docx"
+              "file": "Books/At Home My Skin/Chapter 2 March 2020.docx",
+              "words": 550
             },
             {
               "id": "at-home-my-skin--chapter-3-finding-his-people",
               "title": "Chapter 3 Finding His People",
-              "file": "Books/At Home My Skin/Chapter 3 Finding His People.docx"
+              "file": "Books/At Home My Skin/Chapter 3 Finding His People.docx",
+              "words": 634
             },
             {
               "id": "at-home-my-skin--chapter-4-going-home",
               "title": "Chapter 4 Going Home",
-              "file": "Books/At Home My Skin/Chapter 4 Going Home.docx"
+              "file": "Books/At Home My Skin/Chapter 4 Going Home.docx",
+              "words": 860
             },
             {
               "id": "at-home-my-skin--chapter-5-the-new-normal",
               "title": "Chapter 5 The New Normal",
-              "file": "Books/At Home My Skin/Chapter 5 The New Normal.docx"
+              "file": "Books/At Home My Skin/Chapter 5 The New Normal.docx",
+              "words": 597
             },
             {
               "id": "at-home-my-skin--chapter-6-beyond-the-door",
               "title": "Chapter 6 Beyond the Door",
-              "file": "Books/At Home My Skin/Chapter 6 Beyond the Door.docx"
+              "file": "Books/At Home My Skin/Chapter 6 Beyond the Door.docx",
+              "words": 518
             },
             {
               "id": "at-home-my-skin--chapter-7-faceless-frames",
               "title": "Chapter 7 Faceless Frames",
-              "file": "Books/At Home My Skin/Chapter 7 Faceless Frames.docx"
+              "file": "Books/At Home My Skin/Chapter 7 Faceless Frames.docx",
+              "words": 590
             },
             {
               "id": "at-home-my-skin--chapter-8-full-circle",
               "title": "Chapter 8 Full Circle",
-              "file": "Books/At Home My Skin/Chapter 8 Full Circle.docx"
+              "file": "Books/At Home My Skin/Chapter 8 Full Circle.docx",
+              "words": 525
             }
           ]
         }
-      ]
+      ],
+      "words": 5087
     },
     {
       "id": "from-mumbai-to-cap-dagde",
@@ -941,56 +1103,67 @@
             {
               "id": "from-mumbai-to-cap-dagde--chapter-1-before-the-honeymoon",
               "title": "Chapter 1 Before the Honeymoon",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 1 Before the Honeymoon.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 1 Before the Honeymoon.docx",
+              "words": 1653
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-2-two-weeks-in-paris",
               "title": "Chapter 2 Two Weeks in Paris",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 2 Two Weeks in Paris.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 2 Two Weeks in Paris.docx",
+              "words": 1778
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-3-the-villa-in-cap-dagde",
               "title": "Chapter 3 The Villa in Cap d’Agde",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 3 The Villa in Cap d’Agde.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 3 The Villa in Cap d’Agde.docx",
+              "words": 1394
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-4-a-different-kind-of-holiday",
               "title": "Chapter 4 A Different Kind of Holiday",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 4 A Different Kind of Holiday.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 4 A Different Kind of Holiday.docx",
+              "words": 1521
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-5-the-first-visit",
               "title": "Chapter 5 The First Visit",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 5 The First Visit.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 5 The First Visit.docx",
+              "words": 940
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-6-an-afternoon-at-the-villa",
               "title": "Chapter 6 An Afternoon at the Villa",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 6 An Afternoon at the Villa.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 6 An Afternoon at the Villa.docx",
+              "words": 1640
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-7-the-days-that-followed",
               "title": "Chapter 7 The Days That Followed",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 7 The Days That Followed.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 7 The Days That Followed.docx",
+              "words": 1009
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-8-a-day-at-the-beach",
               "title": "Chapter 8 A Day at the Beach",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 8 A Day at the Beach.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 8 A Day at the Beach.docx",
+              "words": 1054
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-9-the-rest-of-the-honeymoon",
               "title": "Chapter 9 The Rest of the Honeymoon",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 9 The Rest of the Honeymoon.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 9 The Rest of the Honeymoon.docx",
+              "words": 1504
             },
             {
               "id": "from-mumbai-to-cap-dagde--chapter-10-back-to-mumbai",
               "title": "Chapter 10 Back to Mumbai",
-              "file": "Books/From Mumbai to Cap d’Agde/Chapter 10 Back to Mumbai.docx"
+              "file": "Books/From Mumbai to Cap d’Agde/Chapter 10 Back to Mumbai.docx",
+              "words": 600
             }
           ]
         }
-      ]
+      ],
+      "words": 13093
     },
     {
       "id": "finding-my-comfort",
@@ -1005,66 +1178,79 @@
             {
               "id": "finding-my-comfort--chapter-1-a-new-beginning",
               "title": "Chapter 1 A New Beginning",
-              "file": "Books/Finding My Comfort/Chapter 1 A New Beginning.docx"
+              "file": "Books/Finding My Comfort/Chapter 1 A New Beginning.docx",
+              "words": 1440
             },
             {
               "id": "finding-my-comfort--chapter-2-a-place-of-my-own",
               "title": "Chapter 2 A Place of My Own",
-              "file": "Books/Finding My Comfort/Chapter 2 A Place of My Own.docx"
+              "file": "Books/Finding My Comfort/Chapter 2 A Place of My Own.docx",
+              "words": 2129
             },
             {
               "id": "finding-my-comfort--chapter-3-the-summer-heat",
               "title": "Chapter 3 The Summer Heat",
-              "file": "Books/Finding My Comfort/Chapter 3 The Summer Heat.docx"
+              "file": "Books/Finding My Comfort/Chapter 3 The Summer Heat.docx",
+              "words": 1756
             },
             {
               "id": "finding-my-comfort--chapter-4-a-different-kind-of-comfort",
               "title": "Chapter 4 A Different Kind of Comfort",
-              "file": "Books/Finding My Comfort/Chapter 4 A Different Kind of Comfort.docx"
+              "file": "Books/Finding My Comfort/Chapter 4 A Different Kind of Comfort.docx",
+              "words": 1139
             },
             {
               "id": "finding-my-comfort--chapter-5-the-book-in-the-park",
               "title": "Chapter 5 The Book in the Park",
-              "file": "Books/Finding My Comfort/Chapter 5 The Book in the Park.docx"
+              "file": "Books/Finding My Comfort/Chapter 5 The Book in the Park.docx",
+              "words": 906
             },
             {
               "id": "finding-my-comfort--chapter-6-understanding-naturism",
               "title": "Chapter 6 Understanding Naturism",
-              "file": "Books/Finding My Comfort/Chapter 6 Understanding Naturism.docx"
+              "file": "Books/Finding My Comfort/Chapter 6 Understanding Naturism.docx",
+              "words": 1069
             },
             {
               "id": "finding-my-comfort--chapter-7-seven-years-later",
               "title": "Chapter 7 Seven Years Later",
-              "file": "Books/Finding My Comfort/Chapter 7 Seven Years Later.docx"
+              "file": "Books/Finding My Comfort/Chapter 7 Seven Years Later.docx",
+              "words": 2048
             },
             {
               "id": "finding-my-comfort--chapter-8-the-first-invitation",
               "title": "Chapter 8 The First Invitation",
-              "file": "Books/Finding My Comfort/Chapter 8 The First Invitation.docx"
+              "file": "Books/Finding My Comfort/Chapter 8 The First Invitation.docx",
+              "words": 1994
             },
             {
               "id": "finding-my-comfort--chapter-9-beyond-the-city",
               "title": "Chapter 9 Beyond the City",
-              "file": "Books/Finding My Comfort/Chapter 9 Beyond the City.docx"
+              "file": "Books/Finding My Comfort/Chapter 9 Beyond the City.docx",
+              "words": 2430
             },
             {
               "id": "finding-my-comfort--chapter-10-a-different-kind-of-morning",
               "title": "Chapter 10 A Different Kind of Morning",
-              "file": "Books/Finding My Comfort/Chapter 10 A Different Kind of Morning.docx"
+              "file": "Books/Finding My Comfort/Chapter 10 A Different Kind of Morning.docx",
+              "words": 1864
             },
             {
               "id": "finding-my-comfort--chapter-11-an-evening-at-vanam",
               "title": "Chapter 11 An Evening at Vanam",
-              "file": "Books/Finding My Comfort/Chapter 11 An Evening at Vanam.docx"
+              "file": "Books/Finding My Comfort/Chapter 11 An Evening at Vanam.docx",
+              "words": 2218
             },
             {
               "id": "finding-my-comfort--chapter-12-the-road-back",
               "title": "Chapter 12 The Road Back",
-              "file": "Books/Finding My Comfort/Chapter 12 The Road Back.docx"
+              "file": "Books/Finding My Comfort/Chapter 12 The Road Back.docx",
+              "words": 2625
             }
           ]
         }
-      ]
+      ],
+      "words": 21618
     },
     {
       "id": "behind-the-sandstone-walls",
@@ -1079,66 +1265,79 @@
             {
               "id": "behind-the-sandstone-walls--chapter-1-the-summer-arrival",
               "title": "Chapter 1 The Summer Arrival",
-              "file": "Books/Behind the Sandstone Walls/Chapter 1 The Summer Arrival.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 1 The Summer Arrival.docx",
+              "words": 1101
             },
             {
               "id": "behind-the-sandstone-walls--chapter-2-the-house-next-door",
               "title": "Chapter 2 The House Next Door",
-              "file": "Books/Behind the Sandstone Walls/Chapter 2 The House Next Door.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 2 The House Next Door.docx",
+              "words": 1094
             },
             {
               "id": "behind-the-sandstone-walls--chapter-3-an-unexpected-morning",
               "title": "Chapter 3 An Unexpected Morning",
-              "file": "Books/Behind the Sandstone Walls/Chapter 3 An Unexpected Morning.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 3 An Unexpected Morning.docx",
+              "words": 1095
             },
             {
               "id": "behind-the-sandstone-walls--chapter-4-behind-closed-doors",
               "title": "Chapter 4 Behind Closed Doors",
-              "file": "Books/Behind the Sandstone Walls/Chapter 4 Behind Closed Doors.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 4 Behind Closed Doors.docx",
+              "words": 1022
             },
             {
               "id": "behind-the-sandstone-walls--chapter-5-their-story",
               "title": "Chapter 5 Their Story",
-              "file": "Books/Behind the Sandstone Walls/Chapter 5 Their Story.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 5 Their Story.docx",
+              "words": 1155
             },
             {
               "id": "behind-the-sandstone-walls--chapter-6-a-small-experiment",
               "title": "Chapter 6 A Small Experiment",
-              "file": "Books/Behind the Sandstone Walls/Chapter 6 A Small Experiment.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 6 A Small Experiment.docx",
+              "words": 1105
             },
             {
               "id": "behind-the-sandstone-walls--chapter-7-a-new-routine",
               "title": "Chapter 7 A New Routine",
-              "file": "Books/Behind the Sandstone Walls/Chapter 7 A New Routine.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 7 A New Routine.docx",
+              "words": 1098
             },
             {
               "id": "behind-the-sandstone-walls--chapter-8-an-honest-conversation",
               "title": "Chapter 8 An Honest Conversation",
-              "file": "Books/Behind the Sandstone Walls/Chapter 8 An Honest Conversation.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 8 An Honest Conversation.docx",
+              "words": 1056
             },
             {
               "id": "behind-the-sandstone-walls--chapter-9-the-private-courtyard",
               "title": "Chapter 9 The Private Courtyard",
-              "file": "Books/Behind the Sandstone Walls/Chapter 9 The Private Courtyard.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 9 The Private Courtyard.docx",
+              "words": 1036
             },
             {
               "id": "behind-the-sandstone-walls--chapter-10-a-friend-s-visit",
               "title": "Chapter 10 A Friend’s Visit",
-              "file": "Books/Behind the Sandstone Walls/Chapter 10 A Friend’s Visit.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 10 A Friend’s Visit.docx",
+              "words": 1061
             },
             {
               "id": "behind-the-sandstone-walls--chapter-11-the-restored-haveli",
               "title": "Chapter 11 The Restored Haveli",
-              "file": "Books/Behind the Sandstone Walls/Chapter 11 The Restored Haveli.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 11 The Restored Haveli.docx",
+              "words": 1054
             },
             {
               "id": "behind-the-sandstone-walls--chapter-12-the-end-of-summer",
               "title": "Chapter 12 The End of Summer",
-              "file": "Books/Behind the Sandstone Walls/Chapter 12 The End of Summer.docx"
+              "file": "Books/Behind the Sandstone Walls/Chapter 12 The End of Summer.docx",
+              "words": 1118
             }
           ]
         }
-      ]
+      ],
+      "words": 12995
     },
     {
       "id": "seventeen-years-apart",
@@ -1153,101 +1352,121 @@
             {
               "id": "seventeen-years-apart--chapter-1-a-morning-at-the-farm",
               "title": "Chapter 1 A Morning at the Farm",
-              "file": "Books/Seventeen Years Apart/Chapter 1 A Morning at the Farm.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 1 A Morning at the Farm.docx",
+              "words": 2273
             },
             {
               "id": "seventeen-years-apart--chapter-2-seventeen-years-apart",
               "title": "Chapter 2 Seventeen Years Apart",
-              "file": "Books/Seventeen Years Apart/Chapter 2 Seventeen Years Apart.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 2 Seventeen Years Apart.docx",
+              "words": 2842
             },
             {
               "id": "seventeen-years-apart--chapter-3-the-summer-invitation",
               "title": "Chapter 3 The Summer Invitation",
-              "file": "Books/Seventeen Years Apart/Chapter 3 The Summer Invitation.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 3 The Summer Invitation.docx",
+              "words": 1851
             },
             {
               "id": "seventeen-years-apart--chapter-4-familiar-strangers",
               "title": "Chapter 4 Familiar Strangers",
-              "file": "Books/Seventeen Years Apart/Chapter 4 Familiar Strangers.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 4 Familiar Strangers.docx",
+              "words": 1183
             },
             {
               "id": "seventeen-years-apart--chapter-5-beyond-the-haveli",
               "title": "Chapter 5 Beyond the Haveli",
-              "file": "Books/Seventeen Years Apart/Chapter 5 Beyond the Haveli.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 5 Beyond the Haveli.docx",
+              "words": 1563
             },
             {
               "id": "seventeen-years-apart--chapter-6-a-forgotten-photograph",
               "title": "Chapter 6 A Forgotten Photograph",
-              "file": "Books/Seventeen Years Apart/Chapter 6 A Forgotten Photograph.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 6 A Forgotten Photograph.docx",
+              "words": 1387
             },
             {
               "id": "seventeen-years-apart--chapter-7-the-unspoken-truth",
               "title": "Chapter 7 The Unspoken Truth",
-              "file": "Books/Seventeen Years Apart/Chapter 7 The Unspoken Truth.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 7 The Unspoken Truth.docx",
+              "words": 1457
             },
             {
               "id": "seventeen-years-apart--chapter-8-the-missing-years",
               "title": "Chapter 8 The Missing Years",
-              "file": "Books/Seventeen Years Apart/Chapter 8 The Missing Years.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 8 The Missing Years.docx",
+              "words": 1589
             },
             {
               "id": "seventeen-years-apart--chapter-9-two-families-one-son",
               "title": "Chapter 9 Two Families, One Son",
-              "file": "Books/Seventeen Years Apart/Chapter 9 Two Families, One Son.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 9 Two Families, One Son.docx",
+              "words": 2027
             },
             {
               "id": "seventeen-years-apart--chapter-10-a-new-beginning",
               "title": "Chapter 10 A New Beginning",
-              "file": "Books/Seventeen Years Apart/Chapter 10 A New Beginning.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 10 A New Beginning.docx",
+              "words": 1675
             },
             {
               "id": "seventeen-years-apart--chapter-11-a-summer-together",
               "title": "Chapter 11 A Summer Together",
-              "file": "Books/Seventeen Years Apart/Chapter 11 A Summer Together.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 11 A Summer Together.docx",
+              "words": 1704
             },
             {
               "id": "seventeen-years-apart--chapter-12-a-shared-future",
               "title": "Chapter 12 A Shared Future",
-              "file": "Books/Seventeen Years Apart/Chapter 12 A Shared Future.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 12 A Shared Future.docx",
+              "words": 1974
             },
             {
               "id": "seventeen-years-apart--chapter-13-a-home-in-the-hills",
               "title": "Chapter 13 A Home in the Hills",
-              "file": "Books/Seventeen Years Apart/Chapter 13 A Home in the Hills.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 13 A Home in the Hills.docx",
+              "words": 2143
             },
             {
               "id": "seventeen-years-apart--chapter-14-living-the-dream",
               "title": "Chapter 14 Living the Dream",
-              "file": "Books/Seventeen Years Apart/Chapter 14 Living the Dream.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 14 Living the Dream.docx",
+              "words": 2019
             },
             {
               "id": "seventeen-years-apart--chapter-15-the-grand-family-reunion",
               "title": "Chapter 15 The Grand Family Reunion",
-              "file": "Books/Seventeen Years Apart/Chapter 15 The Grand Family Reunion.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 15 The Grand Family Reunion.docx",
+              "words": 1482
             },
             {
               "id": "seventeen-years-apart--chapter-16-a-festival-of-togetherness",
               "title": "Chapter 16 A Festival of Togetherness",
-              "file": "Books/Seventeen Years Apart/Chapter 16 A Festival of Togetherness.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 16 A Festival of Togetherness.docx",
+              "words": 1426
             },
             {
               "id": "seventeen-years-apart--chapter-17-winter-in-the-hills",
               "title": "Chapter 17 Winter in the Hills",
-              "file": "Books/Seventeen Years Apart/Chapter 17 Winter in the Hills.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 17 Winter in the Hills.docx",
+              "words": 1516
             },
             {
               "id": "seventeen-years-apart--chapter-18-a-life-worth-living",
               "title": "Chapter 18 A Life Worth Living",
-              "file": "Books/Seventeen Years Apart/Chapter 18 A Life Worth Living.docx"
+              "file": "Books/Seventeen Years Apart/Chapter 18 A Life Worth Living.docx",
+              "words": 1648
             },
             {
               "id": "seventeen-years-apart--character-guide",
               "title": "Character Guide",
-              "file": "Books/Seventeen Years Apart/Character Guide.docx"
+              "file": "Books/Seventeen Years Apart/Character Guide.docx",
+              "words": 144
             }
           ]
         }
-      ]
+      ],
+      "words": 31903
     },
     {
       "id": "the-silent-census",
@@ -1262,41 +1481,49 @@
             {
               "id": "the-silent-census--chapter-1-the-missing-ledger",
               "title": "Chapter 1 The Missing Ledger",
-              "file": "Books/The Silent Census/Chapter 1 The Missing Ledger.docx"
+              "file": "Books/The Silent Census/Chapter 1 The Missing Ledger.docx",
+              "words": 373
             },
             {
               "id": "the-silent-census--chapter-2-no-pockets",
               "title": "Chapter 2 No Pockets",
-              "file": "Books/The Silent Census/Chapter 2 No Pockets.docx"
+              "file": "Books/The Silent Census/Chapter 2 No Pockets.docx",
+              "words": 291
             },
             {
               "id": "the-silent-census--chapter-3-house-rules",
               "title": "Chapter 3 House Rules",
-              "file": "Books/The Silent Census/Chapter 3 House Rules.docx"
+              "file": "Books/The Silent Census/Chapter 3 House Rules.docx",
+              "words": 314
             },
             {
               "id": "the-silent-census--chapter-4-the-bakers-five-lives",
               "title": "Chapter 4 The Baker’s Five Lives",
-              "file": "Books/The Silent Census/Chapter 4 The Baker’s Five Lives.docx"
+              "file": "Books/The Silent Census/Chapter 4 The Baker’s Five Lives.docx",
+              "words": 297
             },
             {
               "id": "the-silent-census--chapter-5-a-stranger-at-the-gate",
               "title": "Chapter 5 A Stranger at the Gate",
-              "file": "Books/The Silent Census/Chapter 5 A Stranger at the Gate.docx"
+              "file": "Books/The Silent Census/Chapter 5 A Stranger at the Gate.docx",
+              "words": 424
             },
             {
               "id": "the-silent-census--chapter-6-the-founders-silence",
               "title": "Chapter 6 The Founder’s Silence",
-              "file": "Books/The Silent Census/Chapter 6 The Founder’s Silence.docx"
+              "file": "Books/The Silent Census/Chapter 6 The Founder’s Silence.docx",
+              "words": 328
             },
             {
               "id": "the-silent-census--chapter-7-the-scarecrow",
               "title": "Chapter 7 The Scarecrow",
-              "file": "Books/The Silent Census/Chapter 7 The Scarecrow.docx"
+              "file": "Books/The Silent Census/Chapter 7 The Scarecrow.docx",
+              "words": 423
             }
           ]
         }
-      ]
+      ],
+      "words": 2450
     },
     {
       "id": "the-monsoon-train",
@@ -1311,32 +1538,38 @@
             {
               "id": "the-monsoon-train--reel-one",
               "title": "Reel One",
-              "file": "Books/The Monsoon Train/Reel One.docx"
+              "file": "Books/The Monsoon Train/Reel One.docx",
+              "words": 178
             },
             {
               "id": "the-monsoon-train--reel-four",
               "title": "Reel Four",
-              "file": "Books/The Monsoon Train/Reel Four.docx"
+              "file": "Books/The Monsoon Train/Reel Four.docx",
+              "words": 256
             },
             {
               "id": "the-monsoon-train--reel-nine",
               "title": "Reel Nine",
-              "file": "Books/The Monsoon Train/Reel Nine.docx"
+              "file": "Books/The Monsoon Train/Reel Nine.docx",
+              "words": 173
             },
             {
               "id": "the-monsoon-train--the-work",
               "title": "The Work",
-              "file": "Books/The Monsoon Train/The Work.docx"
+              "file": "Books/The Monsoon Train/The Work.docx",
+              "words": 163
             },
             {
               "id": "the-monsoon-train--karol-bagh",
               "title": "Karol Bagh",
-              "file": "Books/The Monsoon Train/Karol Bagh.docx"
+              "file": "Books/The Monsoon Train/Karol Bagh.docx",
+              "words": 267
             },
             {
               "id": "the-monsoon-train--reel-one-again",
               "title": "Reel One, Again",
-              "file": "Books/The Monsoon Train/Reel One, Again.docx"
+              "file": "Books/The Monsoon Train/Reel One, Again.docx",
+              "words": 143
             }
           ]
         },
@@ -1347,66 +1580,79 @@
             {
               "id": "the-monsoon-train--chapter-1-eighteen-cans",
               "title": "Chapter 1 Eighteen Cans",
-              "file": "Books/The Monsoon Train/Chapter 1 Eighteen Cans.docx"
+              "file": "Books/The Monsoon Train/Chapter 1 Eighteen Cans.docx",
+              "words": 1252
             },
             {
               "id": "the-monsoon-train--chapter-2-down-from-the-train",
               "title": "Chapter 2 Down from the Train",
-              "file": "Books/The Monsoon Train/Chapter 2 Down from the Train.docx"
+              "file": "Books/The Monsoon Train/Chapter 2 Down from the Train.docx",
+              "words": 1018
             },
             {
               "id": "the-monsoon-train--chapter-3-the-rule-of-the-veranda",
               "title": "Chapter 3 The Rule of the Veranda",
-              "file": "Books/The Monsoon Train/Chapter 3 The Rule of the Veranda.docx"
+              "file": "Books/The Monsoon Train/Chapter 3 The Rule of the Veranda.docx",
+              "words": 934
             },
             {
               "id": "the-monsoon-train--chapter-4-sync",
               "title": "Chapter 4 Sync",
-              "file": "Books/The Monsoon Train/Chapter 4 Sync.docx"
+              "file": "Books/The Monsoon Train/Chapter 4 Sync.docx",
+              "words": 1118
             },
             {
               "id": "the-monsoon-train--chapter-5-debit-what-comes-in",
               "title": "Chapter 5 Debit What Comes In",
-              "file": "Books/The Monsoon Train/Chapter 5 Debit What Comes In.docx"
+              "file": "Books/The Monsoon Train/Chapter 5 Debit What Comes In.docx",
+              "words": 877
             },
             {
               "id": "the-monsoon-train--chapter-6-the-man-with-the-camera",
               "title": "Chapter 6 The Man with the Camera",
-              "file": "Books/The Monsoon Train/Chapter 6 The Man with the Camera.docx"
+              "file": "Books/The Monsoon Train/Chapter 6 The Man with the Camera.docx",
+              "words": 985
             },
             {
               "id": "the-monsoon-train--chapter-7-the-bank-officer",
               "title": "Chapter 7 The Bank Officer",
-              "file": "Books/The Monsoon Train/Chapter 7 The Bank Officer.docx"
+              "file": "Books/The Monsoon Train/Chapter 7 The Bank Officer.docx",
+              "words": 784
             },
             {
               "id": "the-monsoon-train--chapter-8-the-hill-comes-down",
               "title": "Chapter 8 The Hill Comes Down",
-              "file": "Books/The Monsoon Train/Chapter 8 The Hill Comes Down.docx"
+              "file": "Books/The Monsoon Train/Chapter 8 The Hill Comes Down.docx",
+              "words": 1078
             },
             {
               "id": "the-monsoon-train--chapter-9-the-village-below",
               "title": "Chapter 9 The Village Below",
-              "file": "Books/The Monsoon Train/Chapter 9 The Village Below.docx"
+              "file": "Books/The Monsoon Train/Chapter 9 The Village Below.docx",
+              "words": 768
             },
             {
               "id": "the-monsoon-train--chapter-10-her-people-came",
               "title": "Chapter 10 Her People Came",
-              "file": "Books/The Monsoon Train/Chapter 10 Her People Came.docx"
+              "file": "Books/The Monsoon Train/Chapter 10 Her People Came.docx",
+              "words": 928
             },
             {
               "id": "the-monsoon-train--chapter-11-karol-bagh",
               "title": "Chapter 11 Karol Bagh",
-              "file": "Books/The Monsoon Train/Chapter 11 Karol Bagh.docx"
+              "file": "Books/The Monsoon Train/Chapter 11 Karol Bagh.docx",
+              "words": 862
             },
             {
               "id": "the-monsoon-train--chapter-12-the-monsoon-train",
               "title": "Chapter 12 The Monsoon Train",
-              "file": "Books/The Monsoon Train/Chapter 12 The Monsoon Train.docx"
+              "file": "Books/The Monsoon Train/Chapter 12 The Monsoon Train.docx",
+              "words": 1072
             }
           ]
         }
-      ]
+      ],
+      "words": 12856
     },
     {
       "id": "thirty-rooms-no-mirrors",
@@ -1421,46 +1667,55 @@
             {
               "id": "thirty-rooms-no-mirrors--chapter-1-surrender",
               "title": "Chapter 1 Surrender",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 1 Surrender.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 1 Surrender.docx",
+              "words": 1150
             },
             {
               "id": "thirty-rooms-no-mirrors--chapter-2-kind-lies",
               "title": "Chapter 2 Kind Lies",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 2 Kind Lies.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 2 Kind Lies.docx",
+              "words": 681
             },
             {
               "id": "thirty-rooms-no-mirrors--chapter-3-the-first-truth",
               "title": "Chapter 3 The First Truth",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 3 The First Truth.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 3 The First Truth.docx",
+              "words": 702
             },
             {
               "id": "thirty-rooms-no-mirrors--chapter-4-the-woman-who-was-a-laugh",
               "title": "Chapter 4 The Woman Who Was a Laugh",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 4 The Woman Who Was a Laugh.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 4 The Woman Who Was a Laugh.docx",
+              "words": 676
             },
             {
               "id": "thirty-rooms-no-mirrors--chapter-5-alliances",
               "title": "Chapter 5 Alliances",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 5 Alliances.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 5 Alliances.docx",
+              "words": 704
             },
             {
               "id": "thirty-rooms-no-mirrors--chapter-6-room-seventeen",
               "title": "Chapter 6 Room Seventeen",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 6 Room Seventeen.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 6 Room Seventeen.docx",
+              "words": 723
             },
             {
               "id": "thirty-rooms-no-mirrors--chapter-7-the-mirror",
               "title": "Chapter 7 The Mirror",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 7 The Mirror.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 7 The Mirror.docx",
+              "words": 671
             },
             {
               "id": "thirty-rooms-no-mirrors--chapter-8-reflection",
               "title": "Chapter 8 Reflection",
-              "file": "Books/Thirty Rooms No Mirrors/Chapter 8 Reflection.docx"
+              "file": "Books/Thirty Rooms No Mirrors/Chapter 8 Reflection.docx",
+              "words": 748
             }
           ]
         }
-      ]
+      ],
+      "words": 6055
     },
     {
       "id": "the-forgotten-village",
@@ -1475,66 +1730,184 @@
             {
               "id": "the-forgotten-village--chapter-1-the-ancestral-dream",
               "title": "Chapter 1 The Ancestral Dream",
-              "file": "Books/The Forgotten Village/Chapter 1 The Ancestral Dream.docx"
+              "file": "Books/The Forgotten Village/Chapter 1 The Ancestral Dream.docx",
+              "words": 1296
             },
             {
               "id": "the-forgotten-village--chapter-2-a-village-reborn",
               "title": "Chapter 2 A Village Reborn",
-              "file": "Books/The Forgotten Village/Chapter 2 A Village Reborn.docx"
+              "file": "Books/The Forgotten Village/Chapter 2 A Village Reborn.docx",
+              "words": 1262
             },
             {
               "id": "the-forgotten-village--chapter-3-the-woman-without-a-name",
               "title": "Chapter 3 The Woman Without a Name",
-              "file": "Books/The Forgotten Village/Chapter 3 The Woman Without a Name.docx"
+              "file": "Books/The Forgotten Village/Chapter 3 The Woman Without a Name.docx",
+              "words": 1330
             },
             {
               "id": "the-forgotten-village--chapter-4-the-unexpected-visitor",
               "title": "Chapter 4 The Unexpected Visitor",
-              "file": "Books/The Forgotten Village/Chapter 4 The Unexpected Visitor.docx"
+              "file": "Books/The Forgotten Village/Chapter 4 The Unexpected Visitor.docx",
+              "words": 1349
             },
             {
               "id": "the-forgotten-village--chapter-5-the-forgotten-warning",
               "title": "Chapter 5 The Forgotten Warning",
-              "file": "Books/The Forgotten Village/Chapter 5 The Forgotten Warning.docx"
+              "file": "Books/The Forgotten Village/Chapter 5 The Forgotten Warning.docx",
+              "words": 1411
             },
             {
               "id": "the-forgotten-village--chapter-6-behind-the-wooden-doors",
               "title": "Chapter 6 Behind the Wooden Doors",
-              "file": "Books/The Forgotten Village/Chapter 6 Behind the Wooden Doors.docx"
+              "file": "Books/The Forgotten Village/Chapter 6 Behind the Wooden Doors.docx",
+              "words": 1422
             },
             {
               "id": "the-forgotten-village--chapter-7-cut-off-from-the-world",
               "title": "Chapter 7 Cut Off from the World",
-              "file": "Books/The Forgotten Village/Chapter 7 Cut Off from the World.docx"
+              "file": "Books/The Forgotten Village/Chapter 7 Cut Off from the World.docx",
+              "words": 1403
             },
             {
               "id": "the-forgotten-village--chapter-8-the-betrayal",
               "title": "Chapter 8 The Betrayal",
-              "file": "Books/The Forgotten Village/Chapter 8 The Betrayal.docx"
+              "file": "Books/The Forgotten Village/Chapter 8 The Betrayal.docx",
+              "words": 1295
             },
             {
               "id": "the-forgotten-village--chapter-9-the-inheritance-of-lies",
               "title": "Chapter 9 The Inheritance of Lies",
-              "file": "Books/The Forgotten Village/Chapter 9 The Inheritance of Lies.docx"
+              "file": "Books/The Forgotten Village/Chapter 9 The Inheritance of Lies.docx",
+              "words": 1389
             },
             {
               "id": "the-forgotten-village--chapter-10-the-woman-who-never-left",
               "title": "Chapter 10 The Woman Who Never Left",
-              "file": "Books/The Forgotten Village/Chapter 10 The Woman Who Never Left.docx"
+              "file": "Books/The Forgotten Village/Chapter 10 The Woman Who Never Left.docx",
+              "words": 1471
             },
             {
               "id": "the-forgotten-village--chapter-11-a-place-among-the-ancestors",
               "title": "Chapter 11 A Place Among the Ancestors",
-              "file": "Books/The Forgotten Village/Chapter 11 A Place Among the Ancestors.docx"
+              "file": "Books/The Forgotten Village/Chapter 11 A Place Among the Ancestors.docx",
+              "words": 1441
             },
             {
               "id": "the-forgotten-village--chapter-12-the-village-remembers",
               "title": "Chapter 12 The Village Remembers",
-              "file": "Books/The Forgotten Village/Chapter 12 The Village Remembers.docx"
+              "file": "Books/The Forgotten Village/Chapter 12 The Village Remembers.docx",
+              "words": 1776
             }
           ]
         }
-      ]
+      ],
+      "words": 16845
+    },
+    {
+      "id": "the-naked-truth",
+      "title": "The Naked Truth",
+      "manuscriptKey": "the-naked-truth",
+      "latestAddedAt": 1798718489273,
+      "sections": [
+        {
+          "id": "chapters",
+          "title": "Chapters",
+          "chapters": [
+            {
+              "id": "the-naked-truth--chapter-1-death-behind-closed-gates",
+              "title": "Chapter 1 Death Behind Closed Gates",
+              "file": "Books/The Naked Truth/Chapter 1 Death Behind Closed Gates.docx",
+              "words": 1456
+            },
+            {
+              "id": "the-naked-truth--chapter-2-the-unusual-club",
+              "title": "Chapter 2 The Unusual Club",
+              "file": "Books/The Naked Truth/Chapter 2 The Unusual Club.docx",
+              "words": 1410
+            },
+            {
+              "id": "the-naked-truth--chapter-3-twenty-members",
+              "title": "Chapter 3 Twenty Members",
+              "file": "Books/The Naked Truth/Chapter 3 Twenty Members.docx",
+              "words": 1204
+            },
+            {
+              "id": "the-naked-truth--chapter-4-the-first-lie",
+              "title": "Chapter 4 The First Lie",
+              "file": "Books/The Naked Truth/Chapter 4 The First Lie.docx",
+              "words": 992
+            },
+            {
+              "id": "the-naked-truth--chapter-5-a-respectable-circle",
+              "title": "Chapter 5 A Respectable Circle",
+              "file": "Books/The Naked Truth/Chapter 5 A Respectable Circle.docx",
+              "words": 859
+            },
+            {
+              "id": "the-naked-truth--chapter-6-the-missing-documents",
+              "title": "Chapter 6 The Missing Documents",
+              "file": "Books/The Naked Truth/Chapter 6 The Missing Documents.docx",
+              "words": 887
+            },
+            {
+              "id": "the-naked-truth--chapter-7-an-unexpected-witness",
+              "title": "Chapter 7 An Unexpected Witness",
+              "file": "Books/The Naked Truth/Chapter 7 An Unexpected Witness.docx",
+              "words": 845
+            },
+            {
+              "id": "the-naked-truth--chapter-8-the-second-incident",
+              "title": "Chapter 8 The Second Incident",
+              "file": "Books/The Naked Truth/Chapter 8 The Second Incident.docx",
+              "words": 557
+            },
+            {
+              "id": "the-naked-truth--chapter-9-secrets-beyond-the-estate",
+              "title": "Chapter 9 Secrets Beyond the Estate",
+              "file": "Books/The Naked Truth/Chapter 9 Secrets Beyond the Estate.docx",
+              "words": 596
+            },
+            {
+              "id": "the-naked-truth--chapter-10-the-financial-trail",
+              "title": "Chapter 10 The Financial Trail",
+              "file": "Books/The Naked Truth/Chapter 10 The Financial Trail.docx",
+              "words": 595
+            },
+            {
+              "id": "the-naked-truth--chapter-11-a-perfect-suspect",
+              "title": "Chapter 11 A Perfect Suspect",
+              "file": "Books/The Naked Truth/Chapter 11 A Perfect Suspect.docx",
+              "words": 612
+            },
+            {
+              "id": "the-naked-truth--chapter-12-the-wrong-conclusion",
+              "title": "Chapter 12 The Wrong Conclusion",
+              "file": "Books/The Naked Truth/Chapter 12 The Wrong Conclusion.docx",
+              "words": 490
+            },
+            {
+              "id": "the-naked-truth--chapter-13-the-forgotten-detail",
+              "title": "Chapter 13 The Forgotten Detail",
+              "file": "Books/The Naked Truth/Chapter 13 The Forgotten Detail.docx",
+              "words": 616
+            },
+            {
+              "id": "the-naked-truth--chapter-14-the-naked-truth",
+              "title": "Chapter 14 The Naked Truth",
+              "file": "Books/The Naked Truth/Chapter 14 The Naked Truth.docx",
+              "words": 582
+            },
+            {
+              "id": "the-naked-truth--chapter-15-beyond-the-gates",
+              "title": "Chapter 15 Beyond the Gates",
+              "file": "Books/The Naked Truth/Chapter 15 Beyond the Gates.docx",
+              "words": 565
+            }
+          ]
+        }
+      ],
+      "words": 12266
     }
   ]
 }

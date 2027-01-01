@@ -3,7 +3,6 @@ const KEYS = {
   bookmarks: 'ns-bookmarks',
   notes: 'ns-notes',
   highlights: 'ns-highlights',
-  recentSearches: 'ns-recent-searches',
   covers: 'ns-covers',
   fontScale: 'ns-font-scale',
   theme: 'ns-theme',
@@ -20,6 +19,23 @@ const KEYS = {
   lastPhoto: 'ns-last-photo',
   readingRuler: 'ns-reading-ruler',
   translateLang: 'ns-translate-lang',
+  galleryPrivate: 'ns-gallery-private',
+  homeSteps: 'ns-home-steps',
+}
+
+export function getHomeSteps() {
+  const value = readJson(KEYS.homeSteps, [])
+  if (!Array.isArray(value)) return []
+  return value.filter((index) => Number.isInteger(index) && index >= 0 && index < 5)
+}
+
+export function toggleHomeStep(index) {
+  const done = new Set(getHomeSteps())
+  if (done.has(index)) done.delete(index)
+  else done.add(index)
+  const next = [...done].sort((a, b) => a - b)
+  writeJson(KEYS.homeSteps, next)
+  return next
 }
 
 export function getFinishedIds() {
@@ -202,14 +218,3 @@ export function resetBookProgress(bookId) {
   return { progress, readMap, finishedIds }
 }
 
-export function getRecentSearches() {
-  return readJson(KEYS.recentSearches, [])
-}
-
-export function pushRecentSearch(query) {
-  const q = query.trim()
-  if (!q) return getRecentSearches()
-  const next = [q, ...getRecentSearches().filter((item) => item !== q)].slice(0, 8)
-  writeJson(KEYS.recentSearches, next)
-  return next
-}

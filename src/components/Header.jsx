@@ -54,7 +54,7 @@ function ThemeIcon({ theme }) {
 }
 
 export default function Header({ reader = false, bookmarkActive = false, onToggleBookmark, onOpenChapters }) {
-  const { search, setSearch, fontScale, setFontScale, theme, setTheme, rememberSearch, online } = useAppState()
+  const { search, setSearch, fontScale, setFontScale, theme, setTheme, online } = useAppState()
   const navigate = useNavigate()
   const location = useLocation()
   const percent = Math.round(fontScale * 100)
@@ -73,6 +73,9 @@ export default function Header({ reader = false, bookmarkActive = false, onToggl
             <NavLink className="app-nav-link" to="/" end>
               Stories
             </NavLink>
+            <NavLink className="app-nav-link" to="/lifestyle">
+              Lifestyle
+            </NavLink>
             <NavLink className="app-nav-link" to="/photos">
               Gallery
             </NavLink>
@@ -90,9 +93,6 @@ export default function Header({ reader = false, bookmarkActive = false, onToggl
             onChange={(event) => {
               setSearch(event.target.value)
               if (!photosPage && location.pathname !== '/') navigate('/')
-            }}
-            onKeyDown={(event) => {
-              if (event.key === 'Enter') rememberSearch(search)
             }}
           />
         </div>

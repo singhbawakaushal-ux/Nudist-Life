@@ -605,6 +605,62 @@ body.photo-fullscreen .app-footer {
   margin-bottom: 1.8rem;
 }
 
+.start-here {
+  margin-bottom: 1.8rem;
+}
+
+.start-here-lead {
+  margin: -0.35rem 0 0.85rem;
+}
+
+.start-here-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.start-here-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  padding: 0.85rem 0.9rem 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+}
+
+.start-here-cover {
+  width: 100%;
+  height: 128px;
+  object-fit: cover;
+  margin-bottom: 0.55rem;
+  border-radius: 12px;
+}
+
+.start-here-cover.book-card-cover-plain {
+  height: 128px;
+  min-height: 128px;
+}
+
+.start-here-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.start-here-why {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
 .quick-card {
   padding: 0.85rem 0.9rem 0.95rem;
 }
@@ -755,9 +811,87 @@ body.chapters-drawer-open {
   text-align: left;
 }
 
+.photos-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.photos-privacy-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.6rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.photos-privacy-btn--on {
+  border-color: transparent;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.photos-upload {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1.1rem;
+  padding: 1rem 1.05rem 1.05rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.photos-upload h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+}
+
+.photos-upload p {
+  margin: 0;
+}
+
+.photos-upload label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.photos-upload input,
+.photos-upload select {
+  min-height: 2.6rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-weight: 500;
+}
+
+.photos-upload-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.photos-upload-status {
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
 .photos-layout {
   display: grid;
-  grid-template-columns: 13.5rem minmax(0, 1fr);
+  grid-template-columns: 16.5rem minmax(0, 1fr);
   gap: 1.15rem;
   align-items: start;
 }
@@ -801,7 +935,35 @@ body.chapters-drawer-open {
   cursor: pointer;
 }
 
-.photos-folder-btn span:last-child {
+.photos-folder-main {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.photos-folder-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.photos-folder-thumb {
+  width: 2.15rem;
+  height: 2.15rem;
+  flex: none;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--bg);
+}
+
+.photos-folder-thumb--empty {
+  display: inline-block;
+  border: 1px dashed var(--border);
+}
+
+.photos-folder-count {
+  flex: none;
   color: var(--text-muted);
   font-size: 0.78rem;
   font-weight: 600;
@@ -813,12 +975,69 @@ body.chapters-drawer-open {
   color: var(--accent);
 }
 
-.photos-folder-btn--active span:last-child {
+.photos-folder-btn--active .photos-folder-count {
   color: var(--accent);
 }
 
 .photos-main {
+  position: relative;
   min-width: 0;
+}
+
+.photos-privacy-cover {
+  position: sticky;
+  top: 4.8rem;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin: 0 0 0.9rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  color: var(--text);
+  pointer-events: none;
+}
+
+.photos-privacy-cover button {
+  pointer-events: auto;
+  min-height: 2.4rem;
+  padding: 0.35rem 0.8rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+body.gallery-private .photo-fav-btn {
+  pointer-events: none;
+}
+
+body.gallery-private .photo-card.is-peek {
+  z-index: 2;
+}
+
+body.gallery-private .photo-card.is-peek .photo-img,
+body.gallery-private .photo-card.is-peek .photo-video {
+  filter: none;
+}
+
+body.gallery-private .photo-img,
+body.gallery-private .photo-video,
+body.gallery-private .photo-viewer-img,
+body.gallery-private .photos-folder-thumb {
+  filter: blur(26px);
+}
+
+.book-card-time {
+  display: block;
 }
 
 .photo-toolbar {
@@ -844,6 +1063,7 @@ body.chapters-drawer-open {
 
   .photos-heading {
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     gap: 0.7rem;
   }
@@ -924,8 +1144,8 @@ body.chapters-drawer-open {
   }
 
   .photos-folder-btn {
-    min-height: 2.7rem;
-    padding: 0.7rem 0.75rem;
+    min-height: 3rem;
+    padding: 0.45rem 0.6rem;
   }
 
   .chapters-mobile-btn {
@@ -1136,18 +1356,190 @@ body.chapters-drawer-open {
   line-height: 1.4;
 }
 
+.lifestyle-invite {
+  margin: 0.95rem 0 0;
+  font-size: 0.92rem;
+}
+
+.lifestyle-invite a {
+  color: var(--accent);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.lifestyle-invite a:hover {
+  text-decoration: underline;
+}
+
+.lifestyle-page {
+  display: grid;
+  gap: 1rem;
+  max-width: 52rem;
+  margin: 0 auto;
+}
+
+.lifestyle-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.2rem;
+}
+
+.lifestyle-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.6rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.lifestyle-action--quiet {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.lifestyle-block {
+  padding: 1.15rem 1.2rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.lifestyle-block h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.lifestyle-block > p,
+.lifestyle-close p {
+  margin: 0 0 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.lifestyle-reasons,
+.lifestyle-steps {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+}
+
+.lifestyle-reasons {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+}
+
+.lifestyle-reasons li,
+.lifestyle-steps li {
+  min-width: 0;
+  padding: 0.85rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--surface) 78%, var(--bg));
+}
+
+.lifestyle-reasons h3 {
+  margin: 0 0 0.3rem;
+  font-size: 0.98rem;
+}
+
+.lifestyle-reasons p,
+.lifestyle-steps li {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.lifestyle-steps {
+  padding-left: 0;
+  list-style: none;
+  counter-reset: lifestyle-step;
+}
+
+.lifestyle-step-count {
+  margin: -0.2rem 0 0.75rem;
+  color: var(--accent);
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+
+.lifestyle-steps li {
+  padding: 0;
+  color: var(--text);
+}
+
+.lifestyle-steps button {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.7rem;
+  align-items: start;
+  width: 100%;
+  padding: 0.85rem 0.9rem;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lifestyle-steps button::before {
+  counter-increment: lifestyle-step;
+  content: counter(lifestyle-step);
+  display: grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.lifestyle-steps li.is-done button::before {
+  content: "✓";
+  background: var(--accent);
+  color: #fff;
+}
+
+.lifestyle-steps li.is-done span {
+  text-decoration: line-through;
+  text-decoration-color: color-mix(in oklab, var(--text) 35%, transparent);
+}
+
 @media (width <= 860px) {
-  .lifestyle-values {
+  .lifestyle-values,
+  .lifestyle-reasons {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
+@media (width <= 860px) {
+  .start-here-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (width <= 640px) {
-  .lifestyle-hero {
-    padding: 1.05rem 0.95rem 1rem;
+  .lifestyle-values,
+  .lifestyle-reasons {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .lifestyle-values {
-    grid-template-columns: minmax(0, 1fr);
+  .lifestyle-block,
+  .lifestyle-hero {
+    padding: 1.05rem 0.95rem 1rem;
   }
 }

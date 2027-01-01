@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 const VALUES = [
   { title: 'Body acceptance', text: 'Feel at ease in your own skin, at home and with others.' },
   { title: 'Clothes-free comfort', text: 'Naturism is a simple, everyday way to live without clothes.' },
@@ -27,6 +29,9 @@ export default function LifestyleIntro({ variant = 'stories' }) {
           </li>
         ))}
       </ul>
+      <p className="lifestyle-invite">
+        <Link to="/lifestyle">{gallery ? 'See why this way of living matters' : 'New here? See why people choose nudism'}</Link>
+      </p>
     </section>
   )
 }

@@ -24,6 +24,20 @@ import { useWakeLock } from '../lib/wakeLock'
 
 const COLORS = ['sand', 'gold', 'mint', 'sky', 'rose']
 
+function languagePrefix(lang) {
+  return String(lang || 'en').toLowerCase().split('-')[0]
+}
+
+function voiceForLanguage(voiceList, lang, preferredURI) {
+  const prefix = languagePrefix(lang)
+  const matches = (voice) => voice.lang.toLowerCase().replace('_', '-').startsWith(prefix)
+  if (!lang || prefix === 'en') {
+    return voiceList.find((voice) => voice.voiceURI === preferredURI) || null
+  }
+  const preferred = voiceList.find((voice) => voice.voiceURI === preferredURI && matches(voice))
+  return preferred || voiceList.find(matches) || null
+}
+
 function clearMarks(root, selector) {
   root.querySelectorAll(selector).forEach((mark) => {
     const parent = mark.parentNode
@@ -107,7 +121,7 @@ export default function Reader() {
   const [translateError, setTranslateError] = useState('')
   const [translatedTitle, setTranslatedTitle] = useState('')
   const [translatedBookTitle, setTranslatedBookTitle] = useState('')
-  const speechRef = useRef({ parts: [], index: 0, rate: 1, voiceURI: '', continueNext: true, active: false })
+  const speechRef = useRef({ parts: [], index: 0, rate: 1, voiceURI: '', voices: [], lang: 'en', continueNext: true, active: false })
   const autoReadRef = useRef(false)
   const swipeRef = useRef(null)
   const rulerDragRef = useRef(false)
@@ -237,6 +251,8 @@ export default function Reader() {
       index: 0,
       rate: speechRef.current.rate,
       voiceURI: speechRef.current.voiceURI,
+      voices: speechRef.current.voices,
+      lang: speechRef.current.lang,
       continueNext: speechRef.current.continueNext,
       active: false,
     }
@@ -254,16 +270,18 @@ export default function Reader() {
 
   useEffect(() => {
     speechRef.current.voiceURI = voiceURI
+    speechRef.current.voices = voices
     speechRef.current.continueNext = continueNext
-  }, [voiceURI, continueNext])
+  }, [voiceURI, voices, continueNext])
 
   useEffect(() => {
     if (status !== 'ready' || readyChapterId !== chapter?.id || !autoReadRef.current) return
+    if (translateLang && translateStatus === 'working') return
     autoReadRef.current = false
     startReading()
-    // Start the next chapter after read-aloud continues.
+    // Start the next chapter after read-aloud continues, once a translation is ready.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [status, readyChapterId, chapter?.id, html])
+  }, [status, readyChapterId, chapter?.id, html, translateLang, translateStatus, translated])
 
   useEffect(() => {
     const onSelect = () => {
@@ -380,7 +398,8 @@ export default function Reader() {
     speechRef.current.index = index
     const utterance = new SpeechSynthesisUtterance(parts[index])
     utterance.rate = speechRef.current.rate
-    const voice = voices.find((item) => item.voiceURI === speechRef.current.voiceURI)
+    utterance.lang = speechRef.current.lang || 'en'
+    const voice = voiceForLanguage(speechRef.current.voices, utterance.lang, speechRef.current.voiceURI)
     if (voice) utterance.voice = voice
     utterance.onend = () => {
       if (!speechRef.current.active) return
@@ -407,6 +426,8 @@ export default function Reader() {
       index: 0,
       rate,
       voiceURI,
+      voices,
+      lang: readerLang,
       continueNext,
       active: true,
     }
@@ -508,9 +529,21 @@ export default function Reader() {
                   aria-label="Search this chapter"
                 />
                 {findQuery && <span className="read-find-meta muted small">{findCount} matches</span>}
-                <button type="button" className="read-mini-btn" onClick={speaking ? pauseReading : startReading} disabled={status !== 'ready'}>
+                <button
+                  type="button"
+                  className="read-mini-btn"
+                  onClick={speaking ? pauseReading : startReading}
+                  disabled={status !== 'ready' || (Boolean(translateLang) && translateStatus === 'working')}
+                >
                   {speaking ? 'Pause' : paused ? 'Resume' : 'Read aloud'}
                 </button>
+                {showingTranslation && (
+                  <span className="read-speak-lang muted small">
+                    {voices.some((voice) => voice.lang.toLowerCase().replace('_', '-').startsWith(languagePrefix(translateLang)))
+                      ? `Aloud in ${languageLabel(translateLang)}`
+                      : `${languageLabel(translateLang)} words`}
+                  </span>
+                )}
                 {(speaking || paused) && (
                   <button type="button" className="read-mini-btn" onClick={stopReading}>
                     Stop

@@ -2,8 +2,23 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import LifestyleIntro from '../components/LifestyleIntro'
 import { useAppState } from '../context/AppState'
-import { chapterCount, flattenChapters } from '../lib/books'
+import { chapterCount, flattenChapters, readingTimeLabel } from '../lib/books'
 import { clearProgress, getReadChapters, readJson, resetBookProgress, storageKeys, toggleFinished, writeJson } from '../lib/storage'
+
+const START_HERE = [
+  {
+    id: 'at-home-my-skin',
+    why: 'A quiet first story about being comfortable in your own rooms.',
+  },
+  {
+    id: 'bare-at-home',
+    why: 'Ordinary days at home, lived without clothes.',
+  },
+  {
+    id: 'the-3-day-kingdom',
+    why: 'A short story about trying this life for three days.',
+  },
+]
 
 function bookProgress(book, progress, readMap, finishedIds) {
   const chapters = flattenChapters(book)
@@ -114,8 +129,6 @@ export default function Library() {
     shuffleCover,
     finishedIds,
     setFinishedIds,
-    recentSearches,
-    rememberSearch,
   } = useAppState()
   const [discreetCovers, setDiscreetCovers] = useState(() => Boolean(readJson(storageKeys.discreetCovers, false)))
   const [readMap, setReadMap] = useState(() => getReadChapters())
@@ -155,6 +168,15 @@ export default function Library() {
         .sort((a, b) => (progress[b.id]?.updatedAt || 0) - (progress[a.id]?.updatedAt || 0))
         .slice(0, 6),
     [books, progress, finishedIds],
+  )
+
+  const startBooks = useMemo(
+    () =>
+      START_HERE.map((item) => ({
+        ...item,
+        book: books.find((book) => book.id === item.id),
+      })).filter((item) => item.book),
+    [books],
   )
 
   const finishedBooks = useMemo(
@@ -236,15 +258,6 @@ export default function Library() {
             ))}
           </div>
         </div>
-        {recentSearches.length > 0 && (
-          <div className="library-recent-searches">
-            {recentSearches.map((item) => (
-              <button key={item} type="button" className="library-filter-chip" onClick={() => setSearch(item)}>
-                {item}
-              </button>
-            ))}
-          </div>
-        )}
         {(search || filter !== 'all') && (
           <div className="library-header-meta" aria-live="polite">
             <span className="library-results-count muted small">Results: {filtered.length}</span>
@@ -252,7 +265,6 @@ export default function Library() {
               type="button"
               className="library-clear-btn"
               onClick={() => {
-                if (search) rememberSearch(search)
                 setSearch('')
                 setFilter('all')
               }}
@@ -271,6 +283,7 @@ export default function Library() {
               const chapters = flattenChapters(book)
               const current = chapters.find((chapter) => chapter.id === progress[book.id].chapterId)
               const stats = bookProgress(book, progress, readMap, finishedIds)
+              const time = readingTimeLabel(book)
               const featured = continueBooks.length === 1
               return (
                 <li key={book.id}>
@@ -288,7 +301,10 @@ export default function Library() {
                       )}
                       <span className={featured ? 'continue-feature-copy' : undefined}>
                         <span className="quick-card-title">{book.title}</span>
-                        <span className="quick-card-sub muted">{current?.title || 'Continue'}</span>
+                        <span className="quick-card-sub muted">
+                          {current?.title || 'Continue'}
+                          {time ? ` · ${time}` : ''}
+                        </span>
                         {featured && (
                           <>
                             <span className="book-card-chapter-pill">
@@ -318,6 +334,36 @@ export default function Library() {
         </section>
       )}
 
+      {startBooks.length > 0 && !search && filter === 'all' && (
+        <section className="library-section start-here" aria-labelledby="start-here-title">
+          <h2 id="start-here-title" className="library-section-title">Start here</h2>
+          <p className="start-here-lead muted">Three short stories for someone new to clothes-free living.</p>
+          <ul className="start-here-list">
+            {startBooks.map(({ book, why }) => {
+              const time = readingTimeLabel(book)
+              return (
+                <li key={book.id}>
+                  <Link className="start-here-card" to={`/read/${book.id}`}>
+                    {discreetCovers ? (
+                      <span className="start-here-cover book-card-cover-plain">
+                        <span>{book.title}</span>
+                      </span>
+                    ) : (
+                      <img className="start-here-cover" src={covers[book.id]} alt="" />
+                    )}
+                    <span className="start-here-copy">
+                      <span className="quick-card-title">{book.title}</span>
+                      <span className="start-here-why">{why}</span>
+                      {time ? <span className="book-card-time muted small">{time}</span> : null}
+                    </span>
+                  </Link>
+                </li>
+              )
+            })}
+          </ul>
+        </section>
+      )}
+
       <section className="library-section">
         {filtered.length > 0 && (
           <h2 className="library-section-title">{search || filter !== 'all' ? 'Matching stories' : 'All stories'}</h2>
@@ -332,6 +378,7 @@ export default function Library() {
               const saved = progress[book.id]
               const continueTo = saved?.chapterId ? `/read/${book.id}/${saved.chapterId}` : null
               const stats = bookProgress(book, progress, readMap, finishedIds)
+              const time = readingTimeLabel(book)
               return (
                 <li key={book.id}>
                   <article className={`book-card${shuffleFlash === book.id ? ' is-shuffling' : ''}`} aria-label={book.title}>
@@ -344,6 +391,7 @@ export default function Library() {
                         <span className="book-card-chapter-pill">
                           {stats.read} / {stats.total} chapters
                         </span>
+                        {time ? <span className="book-card-time muted small">{time}</span> : null}
                         <div className="book-card-progress" aria-hidden="true">
                           <span style={{ width: `${stats.pct}%` }} />
                         </div>
@@ -379,7 +427,9 @@ export default function Library() {
         <section className="library-section ns-continue-row">
           <h2 className="library-section-title">Finished</h2>
           <ul className="library-quick-list library-quick-list--horizontal">
-            {finishedBooks.map((book) => (
+            {finishedBooks.map((book) => {
+              const time = readingTimeLabel(book)
+              return (
               <li key={book.id}>
                 <article className={`quick-card${shuffleFlash === book.id ? ' is-shuffling' : ''}`}>
                   <Link to={`/read/${book.id}`}>
@@ -391,6 +441,7 @@ export default function Library() {
                       <img className="quick-card-cover" src={covers[book.id]} alt="" />
                     )}
                     <span className="quick-card-title">{book.title}</span>
+                    {time ? <span className="quick-card-sub muted">{time}</span> : null}
                   </Link>
                   <CardTools
                     discreetCovers={discreetCovers}
@@ -402,7 +453,8 @@ export default function Library() {
                   />
                 </article>
               </li>
-            ))}
+              )
+            })}
           </ul>
         </section>
       )}
