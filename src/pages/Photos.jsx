@@ -12,7 +12,6 @@ import {
 } from '../lib/storage'
 import { useWakeLock } from '../lib/wakeLock'
 import { isVideoItem } from '../lib/media'
-import { uploadGalleryFiles } from '../lib/galleryUpload'
 
 const SLIDE_BASE_MS = 3200
 const SLIDE_SPEEDS = [0.5, 1, 1.5, 2, 3]
@@ -70,7 +69,7 @@ function showVideoFrame(event) {
 }
 
 export default function Photos() {
-  const { library, photoItems, search, reloadPhotos } = useAppState()
+  const { library, photoItems, search } = useAppState()
   const [viewer, setViewer] = useState(null)
   const [viewerItems, setViewerItems] = useState([])
   const [playing, setPlaying] = useState(false)
@@ -84,13 +83,6 @@ export default function Photos() {
   const [keepAwake, setKeepAwake] = useState(() => readJson(storageKeys.keepAwake, true) !== false)
   const [privateOn, setPrivateOn] = useState(() => Boolean(readJson(storageKeys.galleryPrivate, false)))
   const [peekSrc, setPeekSrc] = useState('')
-  const [uploadOpen, setUploadOpen] = useState(false)
-  const [uploadFolder, setUploadFolder] = useState('other')
-  const [newFolder, setNewFolder] = useState('')
-  const [addedBy, setAddedBy] = useState('')
-  const [uploadFiles, setUploadFiles] = useState([])
-  const [uploadStatus, setUploadStatus] = useState('')
-  const [uploading, setUploading] = useState(false)
   const touchX = useRef(null)
   const videoRef = useRef(null)
   const slideMs = Math.round(SLIDE_BASE_MS / speed)
@@ -214,8 +206,7 @@ export default function Photos() {
       list = list.filter(
         (item) =>
           item.name.toLowerCase().includes(query) ||
-          (item.folder || '').toLowerCase().includes(query) ||
-          (item.addedBy || '').toLowerCase().includes(query),
+          (item.folder || '').toLowerCase().includes(query),
       )
     }
     return [...list].sort((a, b) => (a.order || 0) - (b.order || 0))
@@ -351,126 +342,29 @@ export default function Photos() {
             <p className="muted">{galleryCountLabel(visible)} · naturist life at home and outdoors</p>
           </div>
           <div className="photos-heading-actions">
-          <button
-            type="button"
-            className="photos-privacy-btn"
-            aria-expanded={uploadOpen}
-            onClick={() => {
-              setUploadOpen((open) => !open)
-              setUploadStatus('')
-            }}
-          >
-            Add photos
-          </button>
-          <button
-            type="button"
-            className={`photos-privacy-btn${privateOn ? ' photos-privacy-btn--on' : ''}`}
-            aria-pressed={privateOn}
-            onClick={() => changePrivate(!privateOn)}
-          >
-            {privateOn ? 'Show photos' : 'Hide photos'}
-          </button>
-          <button
-            type="button"
-            className="photos-menu-btn"
-            aria-label="Open folders menu"
-            aria-expanded={menuOpen}
-            onClick={() => setMenuOpen(true)}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 7h14M5 12h14M5 17h14" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
-            </svg>
-            Folders
-          </button>
+            <button
+              type="button"
+              className={`photos-privacy-btn${privateOn ? ' photos-privacy-btn--on' : ''}`}
+              aria-pressed={privateOn}
+              onClick={() => changePrivate(!privateOn)}
+            >
+              {privateOn ? 'Show photos' : 'Hide photos'}
+            </button>
+            <button
+              type="button"
+              className="photos-menu-btn"
+              aria-label="Open folders menu"
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen(true)}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 7h14M5 12h14M5 17h14" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+              </svg>
+              Folders
+            </button>
           </div>
         </div>
       </header>
-
-      {uploadOpen && (
-        <form
-          className="photos-upload"
-          onSubmit={async (event) => {
-            event.preventDefault()
-            const folderName = uploadFolder === '__new' ? newFolder.trim() : uploadFolder
-            if (!uploadFiles.length) {
-              setUploadStatus('Choose at least one photo or video.')
-              return
-            }
-            setUploading(true)
-            setUploadStatus('Adding…')
-            try {
-              const data = await uploadGalleryFiles({
-                files: uploadFiles,
-                folder: folderName,
-                addedBy: addedBy.trim(),
-              })
-              await reloadPhotos()
-              setUploadFiles([])
-              setUploadStatus(data.added === 1 ? 'Added 1 file to the gallery.' : `Added ${data.added} files to the gallery.`)
-              if (folderName) setFolder(folderName)
-            } catch (error) {
-              setUploadStatus(error.message || 'The upload did not finish.')
-            } finally {
-              setUploading(false)
-            }
-          }}
-        >
-          <h2>Add photos or videos</h2>
-          <p className="muted">Anyone on this site can add files. They are saved with the gallery, and everyone sees them.</p>
-          <label>
-            Your name
-            <input
-              value={addedBy}
-              onChange={(event) => setAddedBy(event.target.value)}
-              maxLength={40}
-              placeholder="Optional"
-              autoComplete="name"
-            />
-          </label>
-          <label>
-            Folder
-            <select value={uploadFolder} onChange={(event) => setUploadFolder(event.target.value)}>
-              {folders.map((item) => (
-                <option key={item.id} value={item.id}>{item.label}</option>
-              ))}
-              <option value="__new">New folder</option>
-            </select>
-          </label>
-          {uploadFolder === '__new' && (
-            <label>
-              New folder name
-              <input
-                value={newFolder}
-                onChange={(event) => setNewFolder(event.target.value)}
-                maxLength={40}
-                placeholder="For example, Beach day"
-                required
-              />
-            </label>
-          )}
-          <label>
-            Photos and videos
-            <input
-              type="file"
-              accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm,video/quicktime,.mov,.m4v"
-              multiple
-              onChange={(event) => setUploadFiles([...event.target.files])}
-            />
-          </label>
-          {uploadFiles.length > 0 && (
-            <p className="muted small">{uploadFiles.length} selected</p>
-          )}
-          <div className="photos-upload-actions">
-            <button type="submit" className="photos-privacy-btn photos-privacy-btn--on" disabled={uploading}>
-              {uploading ? 'Adding…' : 'Add to gallery'}
-            </button>
-            <button type="button" className="photos-privacy-btn" onClick={() => setUploadOpen(false)}>
-              Close
-            </button>
-          </div>
-          {uploadStatus && <p className="photos-upload-status" aria-live="polite">{uploadStatus}</p>}
-        </form>
-      )}
 
       <div className="photos-layout">
         {folders.length > 0 && !phoneLayout && folderPanel}
